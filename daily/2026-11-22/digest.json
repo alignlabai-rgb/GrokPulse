@@ -1,0 +1,240 @@
+{
+  "date": "2026-11-22",
+  "overview": "11月20〜22日の選択的なまとめ版です。創薬AIのMedChemBench、自動研究の評価、対中チップ輸出許可、AIサーバー値上げ、ロボット評価、長寿研究への批判、仮想細胞研究、リアルタイム動画生成など13件を整理しました。欠落日ごとの日刊版や全件の網羅ではありません。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "OpenAIが医薬化学ベンチマークMedChemBenchを公開",
+      "summary": "11月21日朝（日本時間）のOpenAI公式投稿。医薬化学の推論を測るMedChemBenchを新設し、フロンティアモデルが有望な創薬候補の特定を助けるところまで進んだと説明した。投稿に得点や対象モデル名はなく、解説ページへのリンクが付いている。",
+      "significance": "創薬の化学推論を同じ条件で見比べる公開ベンチマークが加わり、モデル選定の材料になる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/OpenAI/status/2123856316187975756",
+          "label": "OpenAI",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "alphaXiv、自動で研究を進めるAIの評価結果を公開",
+      "summary": "alphaXivは、文献理解から科学実験まで、AIによる研究作業を通して評価するベンチマークの結果を公開したと投稿した。評価に約7400ドルを費やしたと説明している。照合した本文は途中で省略されており、各モデルの得点・単価や個別の指標名は今回確認できない。",
+      "significance": "研究を自動化するAIの評価を比較する材料。個別の性能順位や費用対効果は、結果の原表を確認して判断する必要がある。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/askalphaxiv/status/2123819408577683928",
+          "label": "alphaXiv",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Anthropicの上場に逆風、AI関連株から資金流出とWSJ・CNNが報道",
+      "summary": "11月21日、WSJはAnthropicの新規上場がAI相場の動揺と重なり、想定を超える逆風になったと報じた。同日未明のCNNは、テック株売りでナスダックの年初来上昇が消え、資金がAI関連から出ていると伝えた。二つの投稿に株価や公募価格はない。",
+      "significance": "モデル性能ではなく、上場直後の取引と相場全体の資金流出が同時に報じられた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/WSJ/status/2123987360408813676",
+          "label": "The Wall Street Journal",
+          "posted_at": "2026-11-21"
+        },
+        {
+          "url": "https://x.com/cnnbrk/status/2123838946803126414",
+          "label": "CNN Breaking News",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "米政府の対中AI半導体輸出をReutersとWashington Postが報道",
+      "summary": "11月20日昼（日本時間）のReutersは、下院外交委員会の説明として、2025年12月から2026年5月にNvidiaとAMDの先端AIチップ約90万個が中国企業向けに承認されたと書いた。21日朝のWashington Postは、商務省がNvidia製約58万個の販売を承認し、顧客に国防総省が軍関連とする企業が含まれるとし、収益の一部を取る仕組みにも触れた。",
+      "significance": "約90万個はNVIDIAとAMDを合わせた承認、約58万個はNVIDIA製の販売承認という報道。対象範囲が異なり、出荷済み数量とは区別する。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Reuters/status/2123598909771571245",
+          "label": "Reuters",
+          "posted_at": "2026-11-20"
+        },
+        {
+          "url": "https://x.com/washingtonpost/status/2123918067306512709",
+          "label": "The Washington Post",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "AIが自律で働ける時間の指標に異論、Naam氏とMollick氏が論点を投稿",
+      "summary": "Ramez Naam氏は、AIが自律的に完了できる作業時間の指標が、OpenAIやGoogle内部の実態データと大きく異なると指摘した。Ethan Mollick氏も、自律研究の強い主張を見直す材料としつつ、先端研究の課題に焦点を当てることへの留保を投稿した。本文は途中で省略されている。",
+      "significance": "自律作業の指標と現場の作業をどう比べるかという議論。省略本文にない週数・月数の具体的な見積りは掲載しない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/emollick/status/2123972584400204199",
+          "label": "Ethan Mollick",
+          "posted_at": "2026-11-21"
+        },
+        {
+          "url": "https://x.com/ramez/status/2123944723492782408",
+          "label": "Ramez Naam",
+          "posted_at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "HermesでGemini定額を12月2日に使えるとの噂",
+      "summary": "Yan_xbt氏は、Geminiの有料プランをAPIキー経由ではなくHermes内で使えるようにする対応が12月2日に来る、という噂を投稿した。Googleの了承を得る形だとするが、今回確認したのは本人と引用者の投稿で、GoogleやNousの公式発表は照合していない。",
+      "significance": "有料プランとエージェントの接続を巡る未確認情報。利用可能日や公式の許可が確定した案内としては扱わない。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/Yan_xbt/status/2124134730060706188",
+          "label": "YanXbt",
+          "posted_at": "2026-11-21"
+        },
+        {
+          "url": "https://x.com/DerekBuckley/status/2124494028481700010",
+          "label": "Derek Buckley",
+          "posted_at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "FTがNvidia搭載AIサーバーの最大45%値上げを報道",
+      "summary": "11月22日夜（日本時間）、Financial TimesはDell、HPE、Lenovo、Supermicroが、契約締結の数カ月後もNvidia搭載AIサーバーの価格を最大45%引き上げていると報じた。計算需要の上昇が理由だとしている。率は上限であり、全機種が同じ幅ではない。",
+      "significance": "契約後の値上げは、AI計算を調達する側の予算が短期間で膨らむことを示す。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/FT/status/2124465449874198939",
+          "label": "Financial Times",
+          "posted_at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "NVIDIAがSC26でRubin HPCと新DGX Sparkキットを展示",
+      "summary": "11月21日朝（日本時間）、NVIDIA AI InfrastructureはSC26の終了を投稿した。NVIDIA Rubin HPC、新しいDGX Spark HPC Developer Kit、量子計算に備えたSlurm、CUDAの20年を示し、科学計算におけるAIエージェントと加速計算を紹介した。個別製品の出荷開始日は書かれていない。",
+      "significance": "科学計算向けの構成と開発キットの展示報告。個別の提供時期や調達条件を示す投稿ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NVIDIAAIInfra/status/2123869776833364478",
+          "label": "NVIDIA AI Infrastructure",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Kern開発者が単一GPUで作業速度3.00倍を報告",
+      "summary": "11月22日午後（日本時間）、Kern開発者のsusun氏は、RTX PRO 5000 72GB（SM120）1枚でInkling-2-Miniを動かし、約1日でswarm kernelを18本導入し、ワークロード速度が3.00倍になったと投稿した。vLLMとSGLangに対しエンドツーエンド24件すべてで上回ったとしている。第三者の再現ではない。",
+      "significance": "ワークステーション1枚での推論最適化が、既存エンジンとの比較付きで開発者から出た。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/SuJinYan123/status/2124400868133114065",
+          "label": "susun",
+          "posted_at": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "XDOF、GPT-6.2 Astraのロボット評価Ember-0で41.2%と報告",
+      "summary": "11月21日未明（日本時間）、XDOFはGPT 6.2 Astraがロボット指標Ember-0で41.2%だったと発表した。9月上旬のGPT 6 Astraは19.6%で、指標は近く飽和すると同社は見ている。同日、OpenAIのGreg Brockman氏がロボット用途に強いと投稿した。投稿は得点を述べ、必要な機材の条件は示していない。",
+      "significance": "9月上旬の19.6%から41.2%へ伸びたという評価元の報告。試験条件や実機一般での成功率、独立した再現までは今回確認していない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/xdofai/status/2123822009696342190",
+          "label": "XDOF",
+          "posted_at": "2026-11-20"
+        },
+        {
+          "url": "https://x.com/gdb/status/2123876651583111322",
+          "label": "Greg Brockman",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "長寿研究のデータと統計への批判をMIT Pressが紹介",
+      "summary": "MIT Pressは、長寿研究のデータや統計の質を批判するSaul Justin Newman氏の発言と、New York Timesへのリンクを紹介した。科学的な体裁で収益化できるという同氏の問題提起であり、新しい臨床試験結果を知らせる投稿ではない。",
+      "significance": "寿命延伸の主張を見るとき、データの質と収益化を先に確認する論点が再掲された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/mitpress/status/2124286491065036825",
+          "label": "The MIT Press",
+          "posted_at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "IlluminaのAIラボ、仮想細胞チャレンジでの成果を報告",
+      "summary": "IlluminaのKyle Farh氏は、Arc Instituteが主催する2026年のvirtual cell challengeで、計算と実験のチームが成果を挙げたと投稿した。今回照合した本文には順位や得点はなく、後半は省略されているため、細胞数やデータ提供先の詳細は掲載しない。",
+      "significance": "計算モデルと実験を組み合わせる仮想細胞研究の動き。評価結果の内訳は、今回の短い投稿を超えて確認が必要。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/KyleFarh/status/2123581154628636737",
+          "label": "Kyle Farh MD PhD - Illumina AI Lab",
+          "posted_at": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "マスク氏がAI4の半分でリアルタイムAI動画生成と投稿",
+      "summary": "11月22日朝（日本時間）に引用が広がった、11月21日夜のElon Musk氏の投稿。ゲームエンジンを使わないリアルタイムAI動画生成を、AI4のTRIPアクセラレータ1基の半分だけで実行していると述べた。解像度、フレームレート、製品化の時期は書かれていない。引用者側のGPU換算はここには含めていない。",
+      "significance": "リアルタイムの映像生成が車載向け加速器の一部で動く、という当事者の一次発言である。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/elonmusk/status/2124270426402836626",
+          "label": "Elon Musk",
+          "posted_at": "2026-11-21"
+        },
+        {
+          "url": "https://x.com/HansCNelson/status/2124370391074288004",
+          "label": "Hans C Nelson",
+          "posted_at": "2026-11-22"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索3回、13候補・20原投稿を照合。保存済み試行の11月20〜22日を対象とし、投稿の日付とSnowflake時刻も確認。省略本文にない個別の研究スコア・作業期間・細胞数は掲載せず、HermesのGemini対応は噂として扱います。出所の確認は性能やニュース内容の独立した真偽確認ではありません。",
+  "coverage": {
+    "mode": "catchup",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-22",
+    "timezone": "Asia/Tokyo"
+  },
+  "generated_at": "2026-11-22T23:19:50.546381+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "6f3d2f0c-5a86-4405-be2f-6f9143af4d54",
+    "deduplication": {
+      "previous_verified_dates": [],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 13,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
