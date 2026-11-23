@@ -1,0 +1,246 @@
+{
+  "date": "2026-11-24",
+  "overview": "11月23〜24日の選択的なまとめ版です。中小企業向けOpenWorks、AIの透明性と能力制限の議論、ブラウザ作業エージェント、量子回路設計、ロボット企業Embo、NVIDIA人事報道、脳と音声をつなぐ技術、Klingの画像・動画機能など14件を整理しました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "OpenAIが中小企業向けOpenWorksを開始",
+      "summary": "日本時間11月24日2時44分ごろ、OpenAIはOpenWorksを発表した。地元のAI専門家に資金を出し、オーナー負担なしで中小企業のAI道具と技能を育てる。同日のPolymarketは専門家へ月最大8000ドルと伝えたが、その金額はOpenAI本文にない。",
+      "significance": "大企業導入ではなく、人と資金を付けて小規模事業者へAIを広げる公式プログラムである。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/OpenAI/status/2124922133545714160",
+          "label": "OpenAI",
+          "posted_at": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/Polymarket/status/2124924942726902206",
+          "label": "Polymarket",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "AIの透明性策をMicrosoft幹部が支持、OpenAI研究者は能力に応じた上限を提案",
+      "summary": "Mustafa Suleyman氏はOpenAIの透明性に関する取り組みを支持し、安全なAI開発には各社の調整が難しいと述べた。Reutersは別の投稿で、OpenAI研究者がモデルの知能指標に応じた業界の制限を提案したと報道。省略された本文からMAI-2の具体的な指標値は確認できない。",
+      "significance": "能力開発の透明性と、各社共通の制限をどう設計するかという動き。提案は成立した業界ルールとしては扱わない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/mustafasuleyman/status/2124663594449318173",
+          "label": "Mustafa Suleyman",
+          "posted_at": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/Reuters/status/2124671817973367129",
+          "label": "Reuters",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "第三者評価がGPT-6.2 Astraの価格とSolの得点を整理",
+      "summary": "日本時間11月24日2時22分ごろ、Swiss AI Trust TagはGPT-6.2 AstraとSolの要約を投稿した。Astraは100万トークン8ドル／40ドルへ20%値下げ、両者は同団体の重要サイバー閾値超えとし、MMLU-Pro（n=1,684）でSol 87.23%、Gemini 4 Carbon 91.39%とした。OpenAI公式投稿は未取得。",
+      "significance": "第三者による価格と評価値の速報。価格は提供元の案内、サイバー能力の閾値は評価方法の原文と併せて確認する必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/SwissAiTrustTag/status/2124916583466463531",
+          "label": "Swiss AI Trust Tag",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Karpoがブラウザ作業102件で89%を公開",
+      "summary": "日本時間11月24日1時8分ごろ、KarpoのLeahW氏はkarpo-browserがBrowserbase v2全102タスクで89%だったと投稿した。平均201秒、推定費用9.6セントで、FableとClaude Codeの掲載費用の約13分の1だという。チャート上はClaude Fable 5.2が92%、Gemini 4 Carbonが90%。オープンソースとしている。",
+      "significance": "ブラウザ操作エージェントの成功率と費用が、主要モデルとの比較つきで公開された。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/LeahW_2077/status/2124897850287063068",
+          "label": "LeahW",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "DeepMind、Gemini 4で量子回路を設計し将来の計算コストを最大10分の1にと報告",
+      "summary": "日本時間11月24日2時ごろ、Google DeepMindはGemini 4のエージェント群で新しい量子回路を作り、将来のシミュレーション費用を最大10分の1に下げたと発表した。核融合、化学、創薬を挙げ、初期の量子計算機で回せる効率が課題だとしている。研究段階の成果である。",
+      "significance": "量子計算向け回路設計にAIを使った研究報告。最大10倍という値は発表元の説明で、実際の発電や創薬成果を示すものではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/GoogleDeepMind/status/2124911073266413634",
+          "label": "Google DeepMind",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "ロボットの頭脳を作るEmboが始動、a16zが出資を発表",
+      "summary": "Danijar Hafner氏が、実際の環境で動くロボットの頭脳を作るEmboを紹介した。a16zも出資を発表し、照明や物の位置が変わるだけで技能が崩れる課題を挙げた。照合した本文は途中で省略されており、調達額・参加投資家の全体や詳しい学習方法は確認できない。",
+      "significance": "実環境の変化に耐えるロボット制御へ投資する動き。具体的な性能や一般提供を保証する発表ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/danijar/status/2124911019562811820",
+          "label": "Danijar Hafner",
+          "posted_at": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/a16z/status/2124912966344872091",
+          "label": "a16z",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "NVIDIAの黄仁勲氏がCEO復帰とFT・APが報道、株価上昇も伝える",
+      "summary": "Financial Timesは、NVIDIAがJensen Huang氏をCEOに復帰させ、取引開始前の株価が30%超上昇したと報じた。APも同氏の復帰と米株式相場の上昇を伝えた。今回照合したのは両媒体の投稿で、NVIDIA自身による人事発表は確認していない。",
+      "significance": "AI半導体最大手のトップが代わり、株価と供給を見る前提が報道ベースで動いた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/FT/status/2124868016026407111",
+          "label": "Financial Times",
+          "posted_at": "2026-11-23"
+        },
+        {
+          "url": "https://x.com/AP/status/2124885247791661302",
+          "label": "The Associated Press",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Bloomberg記者が対中Nvidia規制のアジア波及を報告",
+      "summary": "日本時間11月23日20時ごろ、BloombergのMackenzie Hawkins氏は、中国のNvidiaチップ利用を絞る米国の新規制についてアジアの政府・企業を取材したと投稿した。複数企業が混乱し、規則を書くことと執行は別だという指摘を紹介している。規制原文の公式投稿は未取得。",
+      "significance": "半導体の輸出規制が、中国だけでなく東南アジアの調達と執行にも及んでいる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/mackhawk/status/2124820934490235232",
+          "label": "Mackenzie Hawkins",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "ParadromicsとNVIDIA、思考から音声まで10ミリ秒未満を目指す技術協力",
+      "summary": "日本時間11月24日2時3分ごろ、ParadromicsはNvidiaとの技術協力を発表した。考えから音声まで10ミリ秒未満を目標に、脳コンピュータインターフェースへリアルタイムのエッジAIを載せる。達成済みの製品仕様ではなく、開発上の目標である。",
+      "significance": "発話支援の脳機械インターフェースに、端末側のAI計算を載せる協力が始まった。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/paradromics/status/2124911634695229683",
+          "label": "Paradromics Inc.",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Applied Compute、実験手順を扱うオープンウェイトモデルの追加学習を紹介",
+      "summary": "Applied Computeは、一般的なAIモデルが日常の湿式実験の手順判断を苦手とする理由として、失敗からの修正方法の多くが公表されない点を挙げた。オープンウェイトモデルを追加学習したと紹介しているが、本文は省略され、ベンチマークの得点や比較差は今回確認できない。",
+      "significance": "実験現場の暗黙知をAIへ反映する取り組み。原投稿の省略部分にある評価値や提供条件は補わない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/appliedcompute/status/2124873991210869070",
+          "label": "Applied Compute",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "PerturbAIがOpenAIとの創薬連携を媒体掲載で説明",
+      "summary": "PerturbAIは、OpenAIとの1年にわたる創薬標的の探索・開発での連携をGenomeWebが取り上げたと投稿した。CEOが自社の治療プログラムを含む事業モデルを説明している。本文は途中で省略されており、CRISPRの方式や顧客向け業務の詳細は今回確認できない。",
+      "significance": "AIを使う創薬連携の紹介。新しい契約締結や臨床上の効果を知らせる発表とは区別する。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/perturbai_tx/status/2124884426400084254",
+          "label": "Perturb.ai",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "KlingがImage 4.0の一貫した画像セット生成を公開",
+      "summary": "日本時間11月23日21時45分ごろ、Kling AI公式はImage 4.0で、単一プロンプトから被写体と画風を揃えた画像を最大10枚まとめて生成できると発表した。動画モデルではなく、静止画セットの機能紹介である。",
+      "significance": "シリーズ制作でキャラクターや見た目を揃える作業を、1回の指示にまとめられる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Kling_ai/status/2124846759679607044",
+          "label": "Kling AI",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "VeniceがKling 4.0の4K HDRを提供開始",
+      "summary": "日本時間11月24日1時43分ごろ、VeniceはKling 4.0を4KとHDRで使えると発表した。明るい部分を周囲の画面より明るく出せる点を挙げ、匿名でも利用できるとしている。Kling本体の新モデル発表ではなく、Venice上での提供開始である。",
+      "significance": "高解像度とHDRの動画生成を、別サービスの匿名経路から選べるようになった。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/VeniceAI/status/2124906764474933398",
+          "label": "Venice",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kling、AIドキュメンタリー「Aljoša on the Brain Train」のClio金賞を紹介",
+      "summary": "Kling AIは、同社のAIで全編をアニメーション化したハイブリッドドキュメンタリー「Aljoša on the Brain Train」がClio金賞を受けたと紹介した。今回照合した本文には授賞日やナレーションの制作ツールはなく、それらの詳細は補っていない。",
+      "significance": "商業映像の賞レースで、生成AIを制作の中心に置いた作品が公式アカウントから紹介された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Kling_ai/status/2124871880167579674",
+          "label": "Kling AI",
+          "posted_at": "2026-11-23"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索3回、14候補・18原投稿の出所と本文を照合。保存済み試行の11月23〜24日を対象に投稿の日付とSnowflake時刻も確認。長寿の新規情報は未収録。省略本文にない調達額・個別指標・実験スコア・授賞日などは補わず、目標・報道・提供元の性能主張を区別しました。全件の網羅や独立した真偽確認ではありません。",
+  "coverage": {
+    "mode": "catchup",
+    "start_date": "2026-11-23",
+    "end_date": "2026-11-24",
+    "timezone": "Asia/Tokyo"
+  },
+  "generated_at": "2026-11-24T02:58:14.573313+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "39b68e10-18fc-4b01-b904-c0552c0268db",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-11-22"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 14,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
