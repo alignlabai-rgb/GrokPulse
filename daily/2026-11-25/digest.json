@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-25",
+  "overview": "11月24〜25日のXから16件を整理。AIの学習指標、Anthropic株、ClaudeのMCP拡張、対中半導体規制、GPU価格の未確認情報、半導体の研究演題、動画生成、マウスの代謝研究、タンパク質設計などです。製品発表・研究・第三者紹介を分け、原投稿で確認できた内容に絞りました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "METR、OpenAIの学習指標の改善ペースが2026年に約7倍と紹介",
+      "summary": "非営利のMETRは、OpenAIがGPT-3.5以降のフロンティアモデルの事前学習損失を公表したと投稿した。METRによれば対数パープレキシティの低下は、2022〜2025年より2026年初以降で約7倍速い。損失共有はAI研究開発の加速を公共が理解するうえで有用だとしている。",
+      "significance": "モデルの学習状況を公開データで追う材料。学習損失の下がる速さが、実務上の能力や研究速度の7倍向上を意味するわけではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/METR_Evals/status/2125372372039741753",
+          "label": "METR",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "FT、Anthropic株がIPO価格83ドルを一時下回ったと報道",
+      "summary": "Financial Timesは24日、Anthropic株が火曜に最大13.4%下落し、先週の取引開始後はじめて新規公開価格の83ドルを下回ったと伝えた。13.4%と83ドルは同紙の数字で、下落理由の断定は投稿本文にはない。",
+      "significance": "上場直後のAI企業に対する市場評価を示す報道。今回確認したのは値動きの速報で、下落原因や今後の価格は断定できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/FT/status/2125272691896713448",
+          "label": "Financial Times",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "社内の先端AIが公開困難な水準に、Axios記事の社員談を紹介",
+      "summary": "Lisa Abramowicz氏はAxios記事を共有し、AnthropicとOpenAIの社員によれば社内のフロンティアモデルが怖く、公開できない水準になりつつあると紹介した。投稿は記事リンクで、モデル名や未公開機能の中身は書かれていない。",
+      "significance": "公開版と社内版が分かれているという報道は、今使えるモデルの範囲を読む材料になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/lisaabramowicz1/status/2125195094781210725",
+          "label": "Lisa Abramowicz",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Claude、MCPでAI同士の作業分担を拡張へ、SkillsとTasksを案内",
+      "summary": "ClaudeDevsは、アプリとツール・データをつなぐMCPが2年になり、エージェント同士の通信と作業の編成を標準化する方向だと投稿した。ClaudeにはSkills over MCPとTasksとして、その機能をより多く載せるとしている。提供日や対応範囲の細目は本文にない。",
+      "significance": "ツール接続の規約がエージェント間の作業分担まで広がると、Claude上の業務の組み方が変わる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2125289794871963935",
+          "label": "ClaudeDevs",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Claude Codeの作業ひな型を紹介、第三者がAnthropic関連の7リポジトリを投稿",
+      "summary": "Argona氏は、AnthropicチームのClaude Code用の設定や作業ひな型がGitHubで無料公開されているとして、7リポジトリを紹介した。照合した本文で確認できたのはplaygroundへの案内までで、後半は省略されている。各リポジトリの中身や更新日は今回確認していない。",
+      "significance": "作業環境のひな型を探す入口となる第三者紹介。各リンクの公式性、利用条件や現行版との適合は、この投稿だけでは確定しない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Argona0x/status/2125315257937633445",
+          "label": "Argona",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Cointelegraph、Alibabaのシンガポール子会社を米がブラックリストと報道",
+      "summary": "CointelegraphはBloombergを引き、米国がAlibabaのシンガポール子会社を、Nvidia問題の中心とされるMegaspeedとともにブラックリストへ載せ、AlibabaのAI計画が打撃を受けたと伝えた。法令名や発効日の詳細は投稿本文にない。",
+      "significance": "中国企業の海外計算資源が規制対象になると、学習用GPUの調達経路の見通しが変わる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Cointelegraph/status/2125099849079013443",
+          "label": "Cointelegraph",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "SpaceXのBlackwell時間貸し値下げとの投稿、公式確認のない市場観測",
+      "summary": "FY30Turbo氏は、機関向け資料の転載としてSpaceXがBlackwellの時間貸し価格を下げたと投稿した。zerohedgeも関連投稿を共有している。ただし照合した本文は省略されており、具体的な価格・GPU台数・引き渡し時期は確認できない。SemiAnalysis自身の発表は今回取得していない。",
+      "significance": "GPU利用料が変化しているという未確認情報。実際の調達価格や契約更新の判断材料にするには、一次資料や見積りの確認が必要。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/FY30Turbo/status/2125434753008734236",
+          "label": "FY30Turbo",
+          "posted_at": "2026-11-25"
+        },
+        {
+          "url": "https://x.com/zerohedge/status/2125572018917847318",
+          "label": "zerohedge",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "IEDM 2027の注目演題をCutress氏が紹介、2nm CPUやSRAMを列挙",
+      "summary": "Ian Cutress氏はIEDM 2027の注目演題として、MediaTekの2nm GAA・4.7GHz CPU、IBMの2nm・6.7GHz SRAM、ASMLの露光技術、Marvellの光接続などを列挙した。照合した本文は途中で省略されており、後半の企業・製品名は補っていない。",
+      "significance": "次世代半導体の研究発表を追うための索引。演題の数字を量産製品の性能や発売日と同一視しない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/IanCutress/status/2125573131582492870",
+          "label": "Ian Cutress",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "NVIDIA Game Dev、UE 5.9 PreviewのKimodoと推論SDKを案内",
+      "summary": "NVIDIA Game Devは、Unreal Engine 5.9 PreviewのKimodoでキャラクター動作を生成し、リアルタイム照明を改善し、ゲームへAIを入れるRTX Kit、In-Game Inferencing SDK、Nsightの更新をブログで紹介した。開発者向け案内で、対応GPUの要件は本文にない。",
+      "significance": "ゲーム内推論と動作生成が公式プレビューに入ると、実行時AIをエンジンから試作しやすくなる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NVIDIAGameDev/status/2125277643792842861",
+          "label": "NVIDIA Game Dev",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Picsart、Kling 3.0とSeedance 2.5とWan 3を同一課題で比較",
+      "summary": "Picsartは、Kling 3.0、Seedance 2.5、Wan 3に同じ滑走路の写真1枚とプロンプトを与え、同じ歩行・衣装でも細部が異なる3本の映像になったと紹介した。Picsart Flowでの制作例で、定量的な優劣評価ではない。省略本文にある料金・無制限枠や懸賞条件は確認していない。",
+      "significance": "同じ素材から作った映像の違いを見比べる実例。モデル一般の優劣や、広告での効果を検証した比較ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Picsart/status/2125565911188812193",
+          "label": "Picsart",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Runway、日常エージェントから広告動画を作る接続を案内",
+      "summary": "Runwayは、普段使うエージェントが広告を計画し、Runwayへの接続で制作まで進められると紹介した。UGC、モーショングラフィックス、静止画を言語や配信先に合わせて展開するという。照合した本文ではChatGPTなどへの接続に触れているが、後半の対応先や料金・地域の条件は省略されている。",
+      "significance": "企画用エージェントと動画モデルが直結すると、広告の試作をチャットから書き出せる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/runwayml/status/2125246332642427088",
+          "label": "Runway",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Lifespan News、Cambrianの実験薬ATX-304のマウス結果を紹介",
+      "summary": "Lifespan Newsは、Cambrian Bioの実験薬ATX-304が、マウスで食事量を減らさずエネルギー消費を増やして体重を減らし、除脂肪量を保ち、持久力を2倍超にしたと紹介した。照合したのは同媒体の投稿で、試験の原文・独立再現やヒトでの効果は今回確認していない。",
+      "significance": "肥満や代謝に関するマウス段階の研究紹介。人の減量や寿命延長の効果、治療の利用可能性を示す結果ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/LifespanNews/status/2125314712610967635",
+          "label": "Lifespan News",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Nature、OpenAIとAnthropicの言語モデルがタンパク質設計に使えると紹介",
+      "summary": "Natureは、AnthropicとOpenAIの言語モデルがタンパク質を設計し、配列と構造を予測できるとする記事を共有した。従来は専用AIで見られていた能力だという。投稿は紹介であり、精度の数値や対象タンパク質の一覧は含まれない。",
+      "significance": "汎用言語モデルをタンパク質研究へ使う報道。予測や設計ができることと、実際に機能することの実験検証は分けて読む必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Nature/status/2125551270144491845",
+          "label": "Nature",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "BioTenderがタンパク質生成・創薬AIなどの未査読論文6本を紹介",
+      "summary": "BioTenderは、タンパク質生成、創薬エージェント、オミクスの基盤モデルなどについて、bioRxiv 5本とarXiv 1本をまとめたと投稿した。照合した本文で確認できた個別名はPredMemまでで、後半は省略されている。論文全文や実験の再現結果は今回確認していない。",
+      "significance": "新しい研究を探すためのプレプリント紹介。査読済みの結論や実験で再現された性能としては扱わない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Junioryu136689/status/2125584165433192691",
+          "label": "BioTender",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "JoinCare、仮想細胞805チームと希少疾患の第3相計画を短く列挙",
+      "summary": "JoinCareはスレッド冒頭で、805チームが仮想細胞を試験したこと、AI薬剤スクリーニングが希少疾患治療を指し第3相が計画されていること、Microsoftが結合時のタンパク質の動きをモデル化したことを挙げた。薬剤名や試験登録番号は冒頭投稿になく、第3相は計画として書かれている。",
+      "significance": "複数のバイオ研究動向を並べた短いまとめ。薬剤名や試験登録を確認しておらず、第三相試験の開始・成功を示す情報ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/TheJoinCare/status/2125243047252267477",
+          "label": "JoinCare",
+          "posted_at": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "人の神経細胞を将来の計算に使う可能性、Scienceが紹介",
+      "summary": "Science Magazineは、将来の対話AIがシリコンではなく人の神経細胞で動くかもしれない、という構想を紹介した。神経の計算効率が半導体より高いとする一方、その理由は十分に解明されていないと説明。本文は省略され、具体的な装置や稼働製品の性能は確認できない。",
+      "significance": "生体の情報処理を計算に生かす研究構想。実用的なAI製品や、省電力効果の定量実証が発表されたという内容ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ScienceMagazine/status/2125540756907499689",
+          "label": "Science Magazine",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索3回、16候補・17原投稿の出所・日付・本文を照合。ロボット・電池・核融合の新規情報は今回未収録。省略本文にないリポジトリ一覧・GPU価格や契約条件・後半の演題や論文名・生成サービスの提供条件は補わず、動物実験・未査読研究・噂を区別しました。出所の確認は独立した真偽・性能の実証ではありません。",
+  "generated_at": "2026-11-25T23:04:25.333233+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "8174a5cc-0732-449b-9e98-5bd639c6c429",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-11-24"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 16,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
