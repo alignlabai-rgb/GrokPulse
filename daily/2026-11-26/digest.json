@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-26",
+  "overview": "11月25〜26日のXから11件を整理。OpenAIのPrivate Inference試験、行列積の計算量を巡る第三者投稿、Geminiの設定見直し、MCP強化案、NVIDIAの電力管理と工場シミュレーション、老化研究の論文共有、Neuralink試験報道、Klingの制作例です。主張と確認範囲を分けて紹介します。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "OpenAIがPrivate Inferenceを一部顧客向けに試験開始",
+      "summary": "Sam Altman氏は、OpenAI Private Intelligenceの一部として、少数の顧客でPrivate Inferenceを試験中だと発表した。Greg Brockman氏は、モデルが処理している間のプロンプトと応答を厳格に管理する機密計算だと補足した。今回照合した本文には、保存や安全審査の詳しい方式は示されていない。",
+      "significance": "企業の機密データを社外モデルに渡しにくかった業務で、試験参加の余地が広がる段階。一般提供ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/sama/status/2125638790593274259",
+          "label": "Sam Altman",
+          "posted_at": "2026-11-25"
+        },
+        {
+          "url": "https://x.com/gdb/status/2125824585027272727",
+          "label": "Greg Brockman",
+          "posted_at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "行列積の計算量をO(n^(9/4))とするOpenAI論文があると第三者が投稿",
+      "summary": "supawichable氏は、OpenAIの新論文がn×n行列の積の計算量をO(n^(9/4))と示した、とタイ語で紹介した。別の投稿者も、行列積がAIなど多くの計算の基礎だと反応した。今回確認したのは第三者の投稿であり、論文本文、対象条件や証明の正しさは確認していない。",
+      "significance": "大きな数学上の主張として紹介する速報。理論上の計算量の主張と、実装したAIがすぐ速くなることは分けて扱う。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/supawichable/status/2125554788435947643",
+          "label": "supawichable",
+          "posted_at": "2026-11-25"
+        },
+        {
+          "url": "https://x.com/castby9arm/status/2125656421542883828",
+          "label": "นายอาร์ม",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Gemini 4 Neonでは古い制約が足かせに、Schmid氏が設定見直しを紹介",
+      "summary": "Google DeepMindのPhilipp Schmid氏は、Gemini 4 Neonで数週間評価と日常開発をした結果、旧モデル向けに書いたガードレール、Skills、ルールが速度を落としていたと投稿した。変更点5つの詳細はリンク先記事にあり、投稿本文だけでは各項目は分からない。",
+      "significance": "以前のモデル向けの指示を新モデルで見直す実務例。具体的な変更5点や速度の測定値は、今回の投稿本文だけでは確認できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/_philschmid/status/2125579472594223340",
+          "label": "Philipp Schmid",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "暗号研究の発見をAI企業が保留している可能性、Aaronson氏の警告と投稿",
+      "summary": "Polymarketは、計算機科学者Scott Aaronson氏が、OpenAIとAnthropicが広く使われる暗号を破し得る暗号分野の大きな発見を保留している可能性があると警告した、と伝えた。Aaronson氏本人の投稿は今回の検索結果にない。",
+      "significance": "Polymarket経由の未確認情報。暗号が破られた事実や、研究者本人の発言全文を確認したという意味ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Polymarket/status/2125708240554242058",
+          "label": "Polymarket",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "MCPを強化する4案、型付き出力・Skillsの版管理・常時イベントなどを紹介",
+      "summary": "Schmid氏は、SkillsとCLIが広がりMCPが批判された後も、MCPに強気だと投稿した。挙げたのは、Code Modeと型付き出力、バージョン管理付きのネイティブSkills、webhook・stream・pollの常時イベント、MCP Appsの4点。優れたハーネスは優れたMCPクライアントを持つ、と結んでいる。",
+      "significance": "エージェント接続をSkills一辺倒にせず、ツールプロトコル側の機能差が実行環境の差になる、という開発者向け見立て。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/_philschmid/status/2125945282072297794",
+          "label": "Philipp Schmid",
+          "posted_at": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "NVIDIAがDSX MaxLPSで同一電力枠の計算増を説明",
+      "summary": "NVIDIA AI Infrastructureは、DSX MaxLPSがAI計算拠点にワークロードを考慮した電力管理と高電圧配電を組み込むと説明した。同じ電力枠で計算量を最大40%増やすという同社の説明。照合した本文は省略されており、同じ出力での削減率や導入条件は確認できない。",
+      "significance": "電力の上限内で計算量を増やすための設計例。最大40%という値は提供元の主張であり、一般的な導入効果の保証ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NVIDIAAIInfra/status/2125727559287472254",
+          "label": "NVIDIA AI Infrastructure",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "NVIDIA、GTCでAIエージェントと計算基盤を扱うIan Buck氏の講演を予告",
+      "summary": "NVIDIA AI Infrastructureは、GTC Washington, D.C.でIan Buck氏がフルスタックの基盤、米国のイノベーション、AIエージェントや加速計算による科学研究を説明すると告知した。今回照合した本文は途中で省略され、製造拡大の具体的な計画や新製品の発売日は確認できない。",
+      "significance": "新チップの即時発売ではなく、エージェント需要と計算基盤・製造を結びつける公式セッションの予告。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NVIDIAAIInfra/status/2125703772374810830",
+          "label": "NVIDIA AI Infrastructure",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "NVIDIAとSiemensが工場案をデジタルツインで事前検証",
+      "summary": "NVIDIA Omniverseは、SiemensのErlangen電子工場で、AIエージェントが生産シナリオを作り、Omniverseのライブラリで現場を変える前にデジタルツイン上で検証すると紹介した。今回照合した本文には、接続の仕組みや固有のBlueprint名は示されていない。",
+      "significance": "ライン変更前にシミュレーションで案を比べる工場運用の実例で、ロボット新機体の発表ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/nvidiaomniverse/status/2125642894191067624",
+          "label": "NVIDIA Omniverse",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "社会・人口・生物学を結ぶ老化研究の論文、Aging Cellへのリンクを共有",
+      "summary": "David Barzilai氏が、Aging Cell掲載の「Convergent Geroscience: Integrating Social, Population, and Biological Aging Research to Healthy Aging」を共有した。社会・人口・生物学の老化研究を健康な老化へ統合する、という題で、投稿自体に新試験の結果数値はない。",
+      "significance": "老化を単一の生物指標ではなく複数領域で束ねる研究動向の参照先。臨床上の効果は未記載。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/agingdoc1/status/2125387419608662212",
+          "label": "David Barzilai",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Neuralinkの米国での重要試験をFDAが了承とZeroHedgeが投稿",
+      "summary": "ZeroHedgeは、Neuralinkが脳インプラントについて米国でピボタル試験のFDA承認を受けたと投稿し、別投稿でも脳インプラント試験のFDA了承を受けたと伝えた。Neuralink公式アカウントの投稿は今回の結果にない。開始日や対象人数は書かれていない。",
+      "significance": "脳インプラントの試験実施に関する第三者報道。製品の販売承認や臨床効果の確認とは区別し、公式文書は未確認とする。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/zerohedge/status/2125696190360719643",
+          "label": "zerohedge",
+          "posted_at": "2026-11-25"
+        },
+        {
+          "url": "https://x.com/zerohedge/status/2125695056548102486",
+          "label": "zerohedge",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "制作者がKling 4.0で写真から短尺映像を作る手順を公開",
+      "summary": "Meenakshi Yadav氏は、WizstarAI上のKling 4.0で、1枚の人物写真と参照動画からファッション映像や炎のアクション映像を再現する手順を2本投稿した。同一性、カメラ、振り付けを固定するプロンプト例で、Kling側の新モデル発表ではない。",
+      "significance": "既存の動画モデルで人物一貫性と参照動画の構図を揃える実務例。品質保証や商用条件は不明。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/MeenakshiYACS/status/2125809272168812716",
+          "label": "Meenakshi Yadav",
+          "posted_at": "2026-11-26"
+        },
+        {
+          "url": "https://x.com/MeenakshiYACS/status/2125446882617123176",
+          "label": "Meenakshi Yadav",
+          "posted_at": "2026-11-25"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索3回、12候補の16原投稿を照合。ローカル推論の1候補は、省略本文から製品名・速度・対応環境を確認できず除外し11件掲載。中国ラボの単独発表は今回未収録。機密処理・電力削減率・製造計画など、本文にない詳細は補わず、数学・暗号・医療の主張は帰属を明記。出所の照合は独立した真偽確認ではありません。",
+  "generated_at": "2026-11-26T23:04:10.813771+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "d10bbea2-996b-4f03-a977-b029600a2ddc",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-11-25",
+        "2026-11-24"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 11,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
