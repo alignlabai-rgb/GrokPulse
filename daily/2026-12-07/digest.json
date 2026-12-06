@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-07",
+  "overview": "12月1日〜7日朝のX投稿から12件を選んだまとめ版。NVIDIAのオープンモデル予告、次期AIモデルの噂、Qwen系モデルの評価、ロボット開発のデモ、長寿研究、動画AIの価格比較を整理しました。停止期間の全情報を網羅するものではありません。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "NVIDIAがNemotron Decision Modelsを今月後半向けに予告",
+      "summary": "12月7日（日本時間）、NVIDIA AI公式がNemotron Decision Modelsを予告した。ワシントンのGTCで初めて紹介した、構築用のオープンモデルだと説明し、提供は「今月後半」と案内している。一般提供開始の発表ではない。",
+      "significance": "判断向けのオープンモデルが12月中に加わる可能性があり、自前のエージェント構築の選択肢が増える。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NVIDIAAI/status/2129634598934151597",
+          "label": "NVIDIA AI",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Google・OpenAI・Anthropicが暗号研究を一時停止との伝聞",
+      "summary": "12月7日（日本時間）、PolymarketはReuters報道として、Google、OpenAI、AnthropicがNSAの要請でAIを使う暗号研究を一時停止したと投稿した。今回照合したのはPolymarketの投稿で、Reuters原文と各社の発表は未確認。",
+      "significance": "暗号と安全性の研究範囲が狭まるなら、関連機能の公開時期やセキュリティ研究の進め方に影響し得る。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Polymarket/status/2129695644059328555",
+          "label": "Polymarket",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "PromptCatがOpus 5.6とGPT-6.3 Astraの近接公開を推測",
+      "summary": "12月7日7時06分頃（JST）、PromptCatはルーティング結果を示し、Opus 5.6（XHighで24分）とGPT-6.3 Astra（同16分）が近く出るのかと疑問形で書いた。AnthropicとOpenAIの発表投稿は取れていない。",
+      "significance": "次のモデル名が話題になっている段階で、作業時間の差は性能や公開日の確定情報ではない。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/pr0mptcat/status/2129698923627323574",
+          "label": "PromptCat",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "AI DeskがQwen由来35Bモデルのエージェント性能を紹介",
+      "summary": "12月6日12時19分頃（JST）、AI Deskは活性パラメータ3Bの35Bオープンモデルが、すでに最上位ではないOpus 4.8とGPT-5.5をエージェントとコーディングのベンチで上回ったと書き、Qwenチームを称えた。モデル名と得点の内訳は本文にない。",
+      "significance": "小さい活性パラメータでも既存フラッグシップ級の作業を狙える、という第三者評価が共有された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/theaidesk_/status/2129415450459320560",
+          "label": "AI Desk",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "MindBranchesがClaudeやGemini等のエージェント上達法を図解",
+      "summary": "12月6日、MindBranchesが、Claude、Grok Bot、GeminiなどのAIエージェントを使いこなす方法を、記事の要約図として投稿した。引用先のGreg Isenberg氏の投稿はリンクのみで、今回照合した本文から手順の詳細までは分からない。",
+      "significance": "既存のAI助手の使い方を図で追う入口。新製品発表や、上達効果を測定した研究結果ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/MindBranches/status/2129535012819403058",
+          "label": "MindBranches",
+          "posted_at": "2026-12-06"
+        },
+        {
+          "url": "https://x.com/gregisenberg/status/2128546860163879229",
+          "label": "GREG ISENBERG",
+          "posted_at": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "写真1枚からロボット開発、Gemini 4活用の未確認デモが拡散",
+      "summary": "12月7日（日本時間）、Noisy氏はGemini 4で無料のロボット開発システムを使えると主張した。引用されたSprytix氏は、机の写真1枚を3D化し、実機アームを教える方法を紹介。DeepMindの公式発表、実費、動作条件は今回未確認。",
+      "significance": "ロボット開発の民主化として拡散しているが、現時点では未確認のデモ紹介である。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/noisyb0y1/status/2129711074647634060",
+          "label": "Noisy",
+          "posted_at": "2026-12-06"
+        },
+        {
+          "url": "https://x.com/Sprytixl/status/2129572226336804941",
+          "label": "Sprytix",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Glorioso氏が2026年の長寿研究を10項目で年次整理",
+      "summary": "12月6日（日本時間）、Christin Glorioso氏が2026年の長寿研究10選を投稿した。確認できた本文では、老化時計を薬・サプリの試験に使う動きと、セマグルチド利用者の時計が約2〜3歳若く測定されたという主張を紹介している。10項目の全容は省略されている。",
+      "significance": "一年の研究動向を読む入口。時計の測定値が若いという主張と、寿命が延びたことや実年齢の若返りは別の話。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/DrGlorioso/status/2129263982313931137",
+          "label": "Christin Glorioso, MD PhD",
+          "posted_at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Welling氏、長寿研究の初期結果と大きな見出しの距離に言及",
+      "summary": "12月6日、Welling氏は数日間追っていた長寿研究を振り返り、マウスなどで試験の初期段階に出る興味深い数字に触れた。今回取得した本文は途中で省略されているため、個別の薬剤、試験の年齢条件、市場規模の数字は掲載していない。",
+      "significance": "長寿情報を読むとき、初期試験の対象と、人で確立した効果を分けるきっかけになる投稿。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Dr_Welling/status/2129539852370604535",
+          "label": "Dr. Sourabh R. Welling, M.D.",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Zhavoronkov氏が老化研究は6〜7年計画が必要と再掲",
+      "summary": "12月7日0時07分頃（JST）、Zhavoronkov氏はNature Biotechnologyの論文について、掲載は今年9月で、老化研究は6〜7年の期間で計画すべき内容だと投稿した。今週の新規発表ではなく既報の再掲である。",
+      "significance": "長寿テーマでは短期見出しより、複数年の試験設計を前提にするよう当事者が促している。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/biogerontology/status/2129593599092486599",
+          "label": "Alex Zhavoronkov, PhD",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Issa氏が4人の研究者と老化時期・FDA・AIを討論",
+      "summary": "12月6日、Julian Issa氏は長寿研究の4人を約1時間集めた討論動画を公開した。老化を克服できる時期について異なる答えが出て、FDA、AI、長寿科学の誇張も議論したと説明。取得本文に4人全員の名前や、合意した期限は示されていない。",
+      "significance": "時期予測が研究者の間でも割れていることが、一般向けの長い討論として残った。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/juliankissa/status/2129580369263591781",
+          "label": "Julian Issa",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Latchが治療薬の開発を表明、創薬経験者を集めたと投稿",
+      "summary": "12月3日（日本時間）、Kenny Workman氏はLatchが治療薬を開発していると投稿した。オリゴ核酸、抗体、細胞・遺伝子治療を臨床へ進めた経験を持つ創薬人材を集めたと説明。本文は途中で省略され、対象疾患や試験段階の詳細は今回確認できない。",
+      "significance": "AI・バイオ分野の企業が治療薬開発に取り組むという発信。AI評価基盤の仕様や臨床効果の発表とは分けて読む。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/kenbwork/status/2128179754679640429",
+          "label": "Kenny Workman",
+          "posted_at": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "walch氏が動画18モデルの得点と1本価格を比較",
+      "summary": "12月7日1時20分頃（JST）、walch氏は第三者比較として18モデルを示し、Gemini Omni 1.2 Flashは1,541点で1本0.70ドル、Kling 4.0は1,505点で1.54ドル、Sora 2 Proは1,368点で0.80ドル、Veo 3.1は1,364点で3.20ドルだと書いた。各社の料金改定発表ではない。",
+      "significance": "近い得点帯でも単価差が大きく、動画生成は品質とコストを分けて選ぶ必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/0xWalch/status/2129611855031157161",
+          "label": "walch",
+          "posted_at": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "collection_note": "対象は12月1日〜7日朝。X検索3回で得た12件・原投稿14件を照合。半導体の新発表は今回の結果にありません。省略された投稿の詳細は削り、噂・第三者の数字は帰属を明記しました。11月27〜30日は今回の対象外です。",
+  "coverage": {
+    "mode": "catchup",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-07",
+    "timezone": "Asia/Tokyo"
+  },
+  "generated_at": "2026-12-07T08:28:28.831889+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "e28c2c29-cbcc-47f5-b345-0492b0f42db0",
+    "deduplication": {
+      "previous_verified_dates": [],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 12,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
