@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-08",
+  "overview": "OpenAIの売上を巡る報道、Claude Codeの複数モデル運用、AMDのロボット関連買収報道、動画AIの論文・利用順位・試作などを整理しました。第三者による報告や未確認情報は、発信者を明記しています。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "OpenAIの年換算売上が500億ドルで停滞とのWSJ報道を投資家が紹介",
+      "summary": "Steven Fiorillo氏は、WSJがOpenAIの年換算売上が500億ドルで停滞したと報じたことに触れ、見出しが投資家心理を左右することを批判した。照合した投稿本文は途中で省略されている。",
+      "significance": "数字は投稿が引用した報道に基づく。OpenAI自身の実績公表や四半期の売上額は今回確認していない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/stevenfiorillo/status/2130299808548048982",
+          "label": "Steven Fiorillo",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "開発者投稿がDeepSeekやQwenなどを有料AIの代替だと主張",
+      "summary": "Aman氏は月200ドルのClaudeやChatGPTを使う理由を問い、DeepSeek V4.1、Kimi K3.1、Qwen3.8、MiniMax M4はオープンソースでコーディングにかなり良いと書いた。Qais氏はClaude Codeをやめてローカルへ移る人がいるとし、Qwen4-35Bが評判に見合うかを問う。開発元の発表は今回の結果に無い。",
+      "significance": "版名が投稿ごとに異なり、公開済みか実験段階かは未確認のまま利用判断だけが先行している。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/CodeWithAmann/status/2130278908906136034",
+          "label": "Aman",
+          "posted_at": "2026-12-08"
+        },
+        {
+          "url": "https://x.com/qaisdotai/status/2129759746513322432",
+          "label": "Qais",
+          "posted_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Claude CodeでSonnet・Haiku・Opusを分担させる運用を投稿者が紹介",
+      "summary": "xsmryze氏は、Claude CodeでSonnet、Haiku、Opusを同時に使い、それぞれが得意な作業を担当する方法を紹介した。結果の改善と消費トークンの節約を主張している。",
+      "significance": "複数モデルを分担させる運用例。役割の詳細と節約量は、今回照合した本文では確認できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/xsmryze/status/2130065881212346537",
+          "label": "xsmryze",
+          "posted_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "DeepMindのJason Riesa氏が多言語Geminiの採用を告知",
+      "summary": "Google DeepMindの国際化・多言語研究を名乗るJason Riesa氏が、Geminiの採用を投稿した。世界中の人が仕事、学習、創作にAIを使っており、場所や言語を問わずGeminiが作業を終えられるようにしたい、と募集を案内している。新しいモデルのリリース日時や性能数値は書かれていない。",
+      "significance": "世界の利用者が言語を問わず使えるようにする、というチームの採用方針が示された。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/jasonriesa/status/2129996369037332627",
+          "label": "Jason Riesa",
+          "posted_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "AMDのQ3売上134億ドルとQ4見通しをStock Visionが振り返り",
+      "summary": "Stock Visionは、AMDのQ3売上が過去最高の約134億ドルで、Q4見通しが約170億ドルと紹介した。今回照合した本文は途中で省略され、事業別の内訳は確認できない。",
+      "significance": "AI半導体企業の業績を追うための第三者の整理で、今回の投稿自体は新たな決算発表ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/JoyaSweets/status/2129807222968598581",
+          "label": "Stock Vision",
+          "posted_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "市場情報アカウントがAMDによるRobotec買収を伝えた",
+      "summary": "Roboticoは、AMDのPhysical AI分野の買収として、ワルシャワのロボットシミュレーション開発企業Robotecが同社の計算エコシステムに入ったと投稿した。仮想試験・開発と、ハードウェア選定をつなぐシミュレーション能力を広げる、という説明で、金額や完了日は書かれていない。AMD自身の投稿は結果に無い。",
+      "significance": "GPU供給に加え、ロボットを実機前に試すソフト側をAMDが取り込む動きとして第三者が伝えている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/roboticomarket/status/2130256332498542673",
+          "label": "Robotico",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "投稿者がLGエナジーの15工場停止とNVIDIA蓄電を記述",
+      "summary": "Prince Jain氏は、外部からのサイバー攻撃で12月6日にLG Energy Solutionの15工場が停止し、提出資料では売上の32.4%が当該拠点を経由していたと書いた。同社の2.5MW蓄電ユニットはNvidia DSX Readyだとし、電力の安全と計算の安全は別問題ではないと結んでいる。会社側の投稿は結果に無い。",
+      "significance": "AI向け蓄電の供給拠点が攻撃で止まる、という主張だが、現時点では単一の第三者投稿にとどまる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/princejain756/status/2130299559490584632",
+          "label": "Prince Jain",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "細胞老化向け遺伝子治療の初期安全性評価をSmart Scienceが紹介",
+      "summary": "Smart Scienceは、細胞老化を対象に開発された遺伝子治療が初期のヒト安全性評価を通過したと投稿した。照合した本文は途中で省略され、治療名、対象疾患、試験設計や数値は確認できない。",
+      "significance": "治療法の初期研究を追う手がかり。安全性評価への言及から、治療効果や承認状況は判断できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/SmartScience/status/2130093127537201491",
+          "label": "Smart Science",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kreaの研究者がKlingチームの動画生成論文を推奨",
+      "summary": "NYRE氏は生成メディアに関わる人へ、Klingチームの論文を読むよう勧めた。画像・動画生成を支える技術を幅広く扱い、生成技術の進歩がマルチモーダル理解の目安にもなるとの見方を示した。",
+      "significance": "新モデルの宣伝ではなく、動画生成の中身を実装レベルで追うための一次論文への案内になっている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/sleenyre/status/2129737819312824519",
+          "label": "NYRE",
+          "posted_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "DogeDesignerがGrok Imagineの動画利用1位を伝えた",
+      "summary": "DogeDesignerは、Grok ImagineがVercelのAI Gatewayランキングで、生成動画数とリクエスト数の両方で1位になったと投稿した。比較対象としてSeedance 2.5、GoogleのVeo 3.1、Wan v3.0 Video、Klingを挙げ、両方の動画利用順位で先行していると書いている。割合や期間の内訳は投稿に無い。",
+      "significance": "品質評価ではなく、ゲートウェイ上の利用量で動画モデルの並びが入れ替わったという第三者の報告。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/cb_doge/status/2130296549888729148",
+          "label": "DogeDesigner",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "クリエイターがHappy Wanで45秒動画の一貫性を試作",
+      "summary": "Toshi氏は、落ち着いた色彩の45秒動画を作って一貫性を試し、数回の生成では予想より良かったと投稿した。",
+      "significance": "制作者による少数の試作の印象。比較モデルや測定条件の詳細は照合した本文からは分からない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ToshiArte/status/2130044688975691874",
+          "label": "Toshi",
+          "posted_at": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "collection_note": "Xのキーワード検索は3回。掲載した11件は原投稿12件の本文と日付を照合し、本文が省略され確認できない数値や詳細は除きました。バイオ・生命科学（07）は掲載なし。",
+  "generated_at": "2026-12-08T22:58:52.820243+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "408d855b-6a2d-4825-9154-bc8300513afc",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-07"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 11,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
