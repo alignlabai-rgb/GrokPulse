@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-09",
+  "overview": "12月8〜9日（UTC基準の取得分）では、音声エージェント用LLM、コーディング支出のモデル分散、ロボット向け視覚モデル、老化研究の基盤モデル、創薬エージェントの回顧が確認できた。中国AIと半導体の製品発表は、今回の上位結果にはなかった。",
+  "items": [
+    {
+      "category": "03-ai-agents",
+      "headline": "Mossが音声エージェント向けLLM「fastlane-1」を公開",
+      "summary": "Moss CEOのSri Malireddi氏が、リアルタイム音声向けLLM fastlane-1を同社Inferenceで公開したと投稿した。OpenAI互換。同氏の主張ではBluejayのCALLMで32モデル中1位、pass^5は64.5%、SpekoでP90 TTFT 122msかつ35モデル中1位、Retell Tell-1比+10.6点でレイテンシは32%低い。",
+      "significance": "通話用エージェントで、精度と初回応答の速さを同時に比べたモデルが選択候補に加わった。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/srimalireddi/status/2130316742672982109",
+          "label": "Sri Malireddi",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "OpenRouter、11月23日週のコーディング支出でGemini 4 Neonが首位",
+      "summary": "OpenRouter公式は、State of AI報告の有料支出データとして、11月23日の週のコーディング用途でGemini 4 Neonが首位だったと投稿した。首位モデルへ向かう割合の低下から、コーディング先のモデルが分散しているとも示している。",
+      "significance": "実支払いに基づく順位で、開発現場のモデル選択が一つに集中していないことが読める。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/OpenRouter/status/2130379198279930051",
+          "label": "OpenRouter",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "memories.aiが視覚モデル5種「MemoriesReplay」を開始",
+      "summary": "共同創業者Shawn Shen氏は、memories.aiを視覚知能の研究室からロボット向けデータ企業へ位置づけたと投稿した。MemoriesReplayとして視覚モデル5種を公開し、GPT-6 Astra級の精度をコスト約270分の1で出せると主張している。ハード要件の変更は書かれていない。",
+      "significance": "ロボット学習用の視覚推論を、高価な汎用モデルより安く回す選択肢として示された。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/shawnshenjx/status/2130339118454575432",
+          "label": "Shawn Shen",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Stanford Medicineが仮想バイオ企業のAI創薬を回顧投稿",
+      "summary": "Stanford Medicine公式は2026年の振り返りとして、標的探索から臨床試験設計までを担うAIエージェントで仮想バイオテックを作ったと投稿した。リンク先は9月の大学ニュースで、12月9日の新規立ち上げではない。",
+      "significance": "創薬の各段階をエージェントに分ける構成が、研究機関の公式アカウントから再提示された。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/StanfordMed/status/2130377143687561613",
+          "label": "Stanford Medicine",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Aging誌がPrecious3GPTの動画要旨を公開",
+      "summary": "Aging誌公式が、InSilico Medicineらの論文Precious3GPTの要旨動画を投稿した。複数の生物種・オミクス・組織を扱うTransformerで、老化研究と創薬が目的だと説明し、論文ページへリンクしている。",
+      "significance": "老化と創薬を同じ基盤モデルで扱う公開研究が、専門誌の公式投稿で再流通した。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/AgingJrnl/status/2130376977190109370",
+          "label": "Aging Journal",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "第三者投稿がGemini APIの90日無料枠を手順付きで紹介",
+      "summary": "@Israfilv2は、Google Cloud未利用の新規アカウントがExpress Modeで最大90日、カードなしにGemini APIキーを得られると投稿した。例はgemini-2.5-flash。2.5系は毎分10リクエスト、gemini-3.1-pro-previewは動的上限、業務利用かつ個人データ禁止と書いている。Google公式の発表ではない。",
+      "significance": "課金前にGemini APIを試す条件と上限が、開発者向けの手順としてまとまっている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Israfilv2/status/2130646125644533777",
+          "label": "Israfil",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "個人アカウントが数時間以内の新OpenAIモデルを示唆",
+      "summary": "@imjustnewataiは「数時間以内に新しいOpenAIモデルが来る。おそらくGPT 6.3」とだけ投稿した。OpenAI公式の発表、モデル名の確定、提供開始は、同じ検索結果には含まれていない。",
+      "significance": "未確認のモデル名が先に流通しているため、公式発表と分けて受け取る必要がある。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/imjustnewatai/status/2130273710078586946",
+          "label": "imjustnewatai",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "AZ8日本公式が動画生成4モデルの識別クイズを実施",
+      "summary": "AZ8公式は、MAGI-2、Seedance 2.5、Kling、HappyWanで作った4本の映像について、どれがどのモデルかを当てる企画を投稿した。新モデルの仕様公開ではなく、識別コンテストと会員権のプレゼントが内容である。",
+      "significance": "動画生成モデルの見た目の差が、一般向けの比較企画になるほど並んでいる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/AZ8official_JP/status/2130268280262922286",
+          "label": "AZ8official_JP",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "個人開発者がGrok連携の自動取引デスク向けOSS10本を列挙",
+      "summary": "@Bober_smartは、Grokに判断を任せ、約定とリスク管理は決定的なコードで行う24時間取引の構成を投稿した。チャート、スケジューラ、DuckDB、バックテスト、Freqtrade、CCXTなど既存OSS10本を一つのループに束ね、本番前のバックテストとドライランを条件にしている。",
+      "significance": "エージェントに資金の自由裁量を渡さず、監視・執行・検証を分ける参照例になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Bober_smart/status/2130389957923463176",
+          "label": "Bober_smart",
+          "posted_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "個人投稿がStanfordとNIMSの長寿研究連携を伝える",
+      "summary": "@sankalpqevは、テランガーナのイベントに絡め、Stanford University School of MedicineとNIMSがAYUTHAの長寿研究で連携し、投資総額が5.75 lakh croreルピーに達したと投稿した。当事者の公式投稿や金額の内訳は、今回の検索にはない。",
+      "significance": "大型連携の数字が二次投稿だけなので、確認前に事業や投資の判断へ使わない方がよい。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/sankalpqev/status/2130620853931114722",
+          "label": "Sankalp Singh",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "collection_note": "検索は3件のみ。since:2026-12-08 until:2026-12-10、Top、各10件。02中国AI（DeepSeek、Qwen、Kimi、GLM）の一次発表、04のチップ製品・研究、CRISPR、核融合、電池、Sora、Veo、Runwayの製品発表は上位になく、半導体は株価コメントが中心だったため不採用。景品企画と規制論争も除外。投稿時刻は取得値。",
+  "generated_at": "2026-12-09T22:57:39.343614+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "310b710a-468c-4f46-811f-9de21df95d2a",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-08",
+        "2026-12-07"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 10,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
