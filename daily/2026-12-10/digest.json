@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-10",
+  "overview": "TIMEがAnthropicのアミオデイ氏を今年の人に選出。AIエージェントの非同期処理と決済、TSMCの月次売上、幹細胞を作る装置の発表などを整理しました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "TIMEがAnthropicのダリオ・アミオデイ氏を2026年の人に選出",
+      "summary": "TIMEはAnthropic CEOのダリオ・アミオデイ氏を「2026年の人」に選んだ。表紙記事では40人超に取材。別の投稿では、本人が外国からのスパイ工作への懸念を語ったインタビューの一部を紹介した。",
+      "significance": "主要AI企業の経営者が、技術の進歩と企業の情報保全をめぐる議論の中心に立っている。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/TIME/status/2131006656469475441",
+          "label": "TIME",
+          "posted_at": "2026-12-10"
+        },
+        {
+          "url": "https://x.com/TIME/status/2131014849027350686",
+          "label": "TIME",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Anthropicの非同期ツールがMessages APIで一般提供に入ったとAPIEarnが投稿",
+      "summary": "APIEarnは、Anthropicが12月9日に導入した非同期ツールがMessages APIで一般提供になったと伝えた。テスト実行中にClaudeが別作業を進め、結果が揃ってから戻れる、という説明である。Anthropic自身の投稿は今回の検索結果になく、第三者の要約。",
+      "significance": "ツール待ちで止まるエージェントを組む開発者には、APIの待ち方を見直す材料になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/AIkeyEarn/status/2131013652820185213",
+          "label": "APIEarn",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "ChronoLLMが過去の時点での判断を検証するChronoDecide 1.0を発表",
+      "summary": "ChronoLLMは、判断を下した時点で何が分かっていたかをもとに評価するChronoDecide 1.0を発表。後の出来事を学習済みのAIで過去の判断を試すと、その知識が結果に入り込む問題を挙げた。取得した本文からモデルの数と学習期間は確認できない。",
+      "significance": "過去の意思決定をAIに評価させるとき、後知恵が混じる問題を調べる取り組み。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/chronollm/status/2130665059261055229",
+          "label": "ChronoLLM",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "EUがAIエージェントによる解雇を防ぐ方針とFT経由で伝わる",
+      "summary": "欧州の技術番組アカウントetn.が「JUST IN」として、EUは誰もAIエージェントによって解雇されないようにするとFinancial Timesが伝えた、と投稿した。法案の条文、採択状況、施行日はこの投稿だけでは分からない。方針として報じられた段階である。",
+      "significance": "採用・評価・解雇をエージェントに任せる職場システムは、EU規則の行方が制約になり得る。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/etnshow/status/2130952329625252303",
+          "label": "etn.",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "AEONが11月の取引高とQR決済の内訳を発表",
+      "summary": "AEON.XYZは、11月の取引高が8740万、うちQR決済が1370万、累計が8億超と発表した。新興市場の店舗網とAIエージェントをつないだと説明。今回照合した本文には金額の通貨単位や、エージェント自身が行った決済の内訳はない。",
+      "significance": "店舗でのQR決済とAIエージェント決済の接点を示す発信。取引高の全てがエージェント経由かは判断できない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/AEON_Community/status/2130618475131384300",
+          "label": "AEON.XYZ",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Polymarketが中国AI企業の米国内Nvidiaチップ賃借を伝える",
+      "summary": "Polymarket Moneyは「BREAKING」として、中国のAI企業が米国内でNvidiaチップを借りようとしていると報じられた、と投稿した。企業名、数量、契約の有無は書かれていない。reportedlyであり、確認済みの発表ではない。",
+      "significance": "輸出規制下の計算資源の回り方を追う際の未確認情報として扱う段階である。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/PolymarketMoney/status/2131011549930102854",
+          "label": "Polymarket Money",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "PolymarketがBroadcomのカスタムAIチップシェア拡大発言を報道",
+      "summary": "Polymarket Moneyは、Broadcomが自社のカスタムAIチップはNvidiaから「急速にシェアを獲得している」と表明した、と投稿した。割合や対象市場はなく、Broadcom自身の投稿は今回の結果にない。主張の伝聞であり、シェアの実測値ではない。",
+      "significance": "学習・推論の調達先をNvidia一辺倒と見ない材料だが、数字はここにはない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/PolymarketMoney/status/2130812487352107190",
+          "label": "Polymarket Money",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "BloombergがTSMCの11月売上高64%増を報道",
+      "summary": "Bloombergは、TSMCの11月売上がAI計算需要を背景に64%増だったと報じた。投稿は同社記事へのリンクであり、増分の金額や前年・前月のどちらとの比較かは本文には書かれていない。稼働中の需要の指標で、新工場の稼働発表ではない。",
+      "significance": "AI向け半導体需要がファウンドリの直近月次にまだ乗っているかを見る材料になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/business/status/2130928030646141250",
+          "label": "Bloomberg",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "地元分析としてTSMCテキサス工場案の雇用2099人が紹介される",
+      "summary": "Noosheen Hashemi氏は、TSMCが提案する226億ドルのテキサス工場は、地元分析では直接雇用2099人、平均基本給は約13万3000ドルだとした。提案段階の工場で、稼働済みではない。近隣には排出についての説明が必要だとも書いている。",
+      "significance": "米国での先端チップ製造の雇用規模が、提案と地元分析の数字として出た。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/HashemiNoosheen/status/2130725144981127584",
+          "label": "Noosheen Hashemi",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "シンクレア氏の研究室がAIで仮想分子650億件を探索したと第三者が紹介",
+      "summary": "Tesla_Optimusは、ハーバードのデビッド・シンクレア氏がGITEXで長寿研究へのAI活用を語ったと紹介した。研究室が仮想分子650億件を調べたとするが、今回確認した本文は途中で省略され、探索に要した期間や比較条件は確認できない。",
+      "significance": "仮想の候補を調べた件数を伝える投稿。人での安全性や効果を示す結果は今回確認できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Tesla_Optimus_K/status/2130499939851739574",
+          "label": "Tesla_Optimus",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Cellinoのナビハ氏が幹細胞を刷る装置Nebulaを発表",
+      "summary": "Cellinoのナビハ氏は、新しい幹細胞をプリントする初の方法だとしてNebulaを発表した。資金1億ドル超と10年の研究の集大成だとしている。「世界初」は発表者の表現である。臨床で使える量と品質に達したかは、この投稿だけでは確認できない。",
+      "significance": "再生医療研究のための細胞製造に関する発表。製造量や臨床での利用可能性は今回の投稿からは確認できない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/nabihasaklayen/status/2130695117954535564",
+          "label": "Dr. Nabiha",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "JoinCareがAI創薬と細胞応答モデルの動きを一本にまとめ",
+      "summary": "JoinCareはAI・バイオ・DeSciの信号として、HansaとInsilicoがAI設計の治療用酵素を探っていること、GileadがGenesisとのAI創薬協力を広げたこと、DeepMindが治療への細胞応答を予測する新モデルを出したことを1本のスレッドで紹介した。各社の一次投稿は同梱されていない。",
+      "significance": "創薬AIの個別案件を追う入口になるが、詳細は各社の発表で確認が必要。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/TheJoinCare/status/2130594180254810396",
+          "label": "JoinCare",
+          "posted_at": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿を照合した12件を掲載し、同じTIME取材の投稿は1件に統合しました。集計条件が確認できない順位表と販売告知は掲載せず、ロボット・エネルギー、画像・動画・音楽AIは掲載なしです。",
+  "generated_at": "2026-12-10T22:56:51.284428+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "d4366a6b-9db7-4488-9f86-e8b0923d28df",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-09",
+        "2026-12-08"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 12,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
