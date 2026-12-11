@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-11",
+  "overview": "Anthropicのリスク評価、Antigravityの利用枠、AMDのロボット開発基盤、NVIDIA B300向けの専有推論を取り上げました。長寿研究の予測評価や、動画AIで指を数える試作、商品動画の比較も収録しています。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "ロイターがAnthropicの自己改良リスクを「低」から「不確実」へ更新と報道",
+      "summary": "ロイターは12月11日、Anthropicが自社のリスク警告を引き上げ、より強力な版をAI自身が訓練する危険について評価を「low」から「uncertain（不確実）」へ改めたと伝えた。音声ニュースへの導線であり、評価変更の全文や発効日はこの投稿だけでは確認できない。",
+      "significance": "主要モデル企業自身が、自己改善ループのリスク判断を一段慎重にした可能性がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Reuters/status/2131378490222035450",
+          "label": "Reuters",
+          "posted_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "PromptCatがGPT-6.3 AstraとOpus 5.6の費用と所要時間を比較",
+      "summary": "PromptCatは、ルーティング済みのGPT-6.3 Astraが3.44ドル・15分、Opus 5.6が9.22ドル・31分だったとし、Astraの方が3倍安く2倍速いと書いた。個人の1回の作業計測であり、OpenAIやAnthropicの公式発表や同条件の再現手順は示されていない。",
+      "significance": "新名称モデルの実利用コストを見る材料だが、単一計測なので一般化はできない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/pr0mptcat/status/2131348975219519627",
+          "label": "PromptCat",
+          "posted_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "米議員のAIモデル公開・ダウンロード規制案を受け、保存を呼びかける投稿",
+      "summary": "Layton Gott氏は、米議員がモデル公開を制限し一部のダウンロードに登録を求める提案を2本出したと投稿した。容量別にモデルの保存候補を挙げるとしているが、今回照合した本文は一覧の直前で省略されている。",
+      "significance": "公開モデルへのアクセスが今後どう変わるかを追う手がかり。提案本文や採択状況は今回の投稿では確認できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Layton_Gott/status/2131205792267137160",
+          "label": "Layton Gott",
+          "posted_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "AntigravityのGemini利用枠にプランごとの差があると投稿者が報告",
+      "summary": "王本聪氏は、同じPro表示でも有料契約と試用でAntigravityの枠に差があると投稿。有料Proは5時間ごとに枠が更新され、NeonとCarbonを使えると説明した。取得した本文は試用プランの説明で省略され、Googleの告知は今回確認できない。",
+      "significance": "契約と試用で利用できるモデルや枠が異なる可能性を伝える利用者の報告。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/bencongyyds/status/2130838660207546646",
+          "label": "王本聪",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "KalshiがプレマーケットでNvidia、TSMC、Intelの下落を投稿",
+      "summary": "予測市場のKalshiは12月11日、半導体株がプレマーケットで再び下落し、Nvidiaが-5%、TSMCが-4%、Intelが-4%だったと画像付きで投稿した。下落の原因や終値は書かれていない。",
+      "significance": "AI計算需要の代表銘柄が、この朝の取引前時点で揃って売られていた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Kalshi/status/2131384631153082611",
+          "label": "Kalshi",
+          "posted_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "GMI CloudがNVIDIA B300向けの専有推論を発表",
+      "summary": "GMI CloudはNVIDIA B300でオープンモデルを運用する専有推論サービスを発表した。提携先のEagleは、同GPUにEAGLE-4を導入し、バッチサイズ1で毎秒703トークンに達したと報告。対象モデルの内訳や他構成との比較は、この投稿では確認できない。",
+      "significance": "最新GPUを専有する推論が、公開モデルの運用選択肢として加わる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/gmi_cloud/status/2131070454291165683",
+          "label": "GMI Cloud",
+          "posted_at": "2026-12-10"
+        },
+        {
+          "url": "https://x.com/EagleCorp/status/2131262968793092308",
+          "label": "Eagle",
+          "posted_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "AMDがKria AI Robotics開発基盤の注文開始を公式発表",
+      "summary": "AMD Embeddedは、Kria AI Robotics Developer Platformを自律ロボット向けとして業界初のオープンで統合された基盤だと発表した。CPU、GPU、NPU、FPGAを一つのプラットフォームに載せ、試作を速めPhysical AIの開発を進めるものだとし、注文開始を案内している。価格と対応ロボットの一覧は投稿本文にない。",
+      "significance": "ロボット試作で、CPUからFPGAまでを分けて組まずに始められる公式基盤が出た。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/AMDembedded/status/2131072763716600245",
+          "label": "AMD Embedded",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "LatchBioが長寿研究の実験結果を予測するAI評価を紹介",
+      "summary": "LatchBioのKenny Workman氏は、長寿研究の実験結果をAIエージェントが予測できるか調べる評価を紹介した。正解を伏せた仮説などを使った36件の評価だという。確認できた投稿は途中で省略され、モデルの順位や人間との比較は確認できない。",
+      "significance": "実験結果の予測という課題でAIを評価する取り組み。医学的な効果が確認されたという発表ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/kenbwork/status/2131093258830791050",
+          "label": "Kenny Workman",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "omid氏が声と指の数え上げで動画モデルを比較",
+      "summary": "omid氏は、AI動画モデルが声と指で数えられるかを試し、HappyWanだけが10まで全部正しく、Seedance 2.5は4と8を外し、Kling 4は3を外して指の大半も誤ったと投稿した。プロンプトは返信側にあり、この本文だけでは条件の全体は分からない。製品の正式リリース告知ではない。",
+      "significance": "声と指を同時に数える場面で、同じ題材でも制作者の試作によってモデルごとに異なる結果が出た。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/omidaziz/status/2131120922119778569",
+          "label": "omid",
+          "posted_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "WisePPCがVeo、Kling、MiniMax H3、Grokで商品動画を比較",
+      "summary": "WisePPCは、Amazon向け商品動画をVeo、Kling、MiniMax H3、Grokで作り、難しかったのはモデルが商品そのものを変えてしまうことだったと書いた。モデルごとの挙動と秒あたり費用は同社ブログへ案内している。登場人物はAI生成だと明記され、各モデルの数値はこの投稿本文にはない。",
+      "significance": "商品映像では、見た目の上手さより同一性を保つかが実用上の分岐になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/WisePPC2025/status/2131388733442171294",
+          "label": "WisePPC",
+          "posted_at": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿11件の本文と日付を照合して10件を掲載しました。途中で省略された投稿から確認できない数値や仕様は省きました。",
+  "generated_at": "2026-12-11T23:01:11.013344+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "d178875d-5ae7-4fcf-b85f-be5f39a64c04",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-10",
+        "2026-12-09"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 10,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
