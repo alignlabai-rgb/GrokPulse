@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-13",
+  "overview": "2026-12-12 0:00から2026-12-13 23:02（JST）の選択的な統合キャッチアップ。確認できたのはGemini Neonの利用、企業エージェント、半導体・昇騰の二次情報が中心。網羅ではなく、検索で裏が取れた話題だけをまとめた。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "GoogleのLogan Kilpatrick氏、Gemini NeonのAPI利用急増を投稿",
+      "summary": "2026年12月13日、Gemini担当のLogan Kilpatrick氏は、API上のNeon利用が急伸していると投稿した。同日の新モデル発表ではなく、既存Neonの呼び出しが増えているという現場の観測である。",
+      "significance": "Neonが試作枠を出て、開発者向けAPIで実利用されているサインになる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/OfficialLoganK/status/2131968742959833277",
+          "label": "Logan Kilpatrick",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "GoogleのSaboo氏、NeonとAntigravityのエージェント群を推奨",
+      "summary": "2026年12月13日、GoogleのShubham Saboo氏は、Gemini 4 NeonのオーケストレータとAntigravity上のエージェント／スウォームを週次の実践メモとして挙げた。新機能の発売告知ではなく、本人の利用指針である。",
+      "significance": "単発チャットより、オーケストレータ配下で複数エージェントを組む使い方が前面に出た。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Saboo_Shubham_/status/2132011642829603281",
+          "label": "Shubham Saboo",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "第三者投稿、Anthropicが顧客58社・約300用途の価値を図示",
+      "summary": "2026年12月13日、Shaun氏がAnthropicの図を紹介した。顧客58社への聞き取りで約300用途を、価値と組織変更の大きさで並べたという。同氏の読みでは、場当たりの分析は低価値、役割や業務の組み替えが高価値側だった。",
+      "significance": "効果はプロンプトより、業務とデータの組み替えに寄る、という導入判断の材料になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/shaundevan_/status/2132103852505677852",
+          "label": "Shaun",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "二次集計の引用、企業VCの51%がAIエージェント向け",
+      "summary": "2026年12月13日、Chia氏が@treg_aiの集計として、企業VCの51%がAIエージェント、エンジェルの47%が開発ツール、ヘルスケアは合計4100万ドル、と投稿した。対象期間と母数は本文だけでは分からない。",
+      "significance": "資金の重心がモデル単体より、エージェントと開発ツールへ寄っている可能性を示す二次データ。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/withchiay/status/2132035883205316993",
+          "label": "Chia Y",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "動画投稿が伝えるJensen Huang氏のトークン支出基準",
+      "summary": "2026年12月13日、yamato氏は動画付きで、年俸50万ドルの技術者に年末のトークン支出を問い、5000ドルなら問題視し、基準は25万ドルだとHuang氏が語った、と紹介した。発言日自体はこの投稿からは特定できない。",
+      "significance": "コードを打つ仕事から、仕様とエージェント運用へ移す、という経営者発言が再流通した。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/yamatonvm/status/2132105786507620671",
+          "label": "yamato",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "昇騰Atlasの設定にNVIDIA網卡名、依存か互換かで応酬",
+      "summary": "2026年12月13日、Yaya氏は、元OpenAI研究員が华为openUBMCのVPDにAtlas 950/960向けConnectX-7とBlueField-3があると指摘した、と伝え、混合挿卡用の互換設定で依存ではないと反論した。基幹はUnifiedBusとHi1822/Hi1872だとしている。",
+      "significance": "昇騰のネットワーク自前度と、輸出規制の次の標的論を読む材料。確定事実ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/yayajj666/status/2131987791508877784",
+          "label": "Yaya",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "市場投稿、ASMLが金曜に5%超高で半導体株が戻した",
+      "summary": "2026年12月13日、David Brooks氏は金曜にASMLが5%超上昇し半導体株が回復したと書いた。NVIDIA、AMD、BroadcomのどれがAIチップを主導しても先端製造はASML依存、という見立てで、新製品の発表ではない。",
+      "significance": "計算資源の制約がチップ設計だけでなく露光装置側にも残る、という市場の読み。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/BrooksValue8/status/2132105627451244622",
+          "label": "David Brooks",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "collection_note": "x_keyword_searchをTop・各10件、since:2026-12-12 until:2026-12-14で指定3クエリのみ実施。01・03と02/04の二次投稿が中心。05のロボット・電池・核融合、06長寿、07のCRISPR等、08のSora/Kling/Veo/Runway製品は同名の芸能・日常投稿が大半で該当なし。DeepSeek/Qwen/Kimi/GLMの一次発表もなし。欠日版は作らず、選択的な合本。",
+  "coverage": {
+    "mode": "catchup",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "timezone": "Asia/Tokyo"
+  },
+  "generated_at": "2026-12-13T23:03:05.643535+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "4dbe2f94-b67c-4f62-9880-159b1ca8849b",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-11"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 7,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
