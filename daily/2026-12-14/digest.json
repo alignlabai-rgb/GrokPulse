@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-14",
+  "overview": "DeepSeekが新しいFlashをWeb・アプリ・APIで公開。動画ではKling 4.5 Previewの提供予告と、16モデルの比較が出ました。API仲介の価格告知、米政府のサイバー対策を巡る投稿、AI半導体と長寿研究の提携動向も取り上げました。",
+  "items": [
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "DeepSeekがV4.1-Flash-1214をWeb・アプリ・APIで公開",
+      "summary": "DeepSeekはV4.1-Flash-1214をWeb、アプリ、APIで提供開始した。公式投稿は、AIがツールを使う作業の性能と完了速度を改善し、APIの呼び出し方法は従来どおりと説明。Terminal-Benchの改善幅は第三者の投稿によるもので、今回確認した公式本文に数値はない。",
+      "significance": "既存のAPI呼び出しを変えずに新しいFlashを使える。作業時間や費用の差は利用条件によって変わる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+          "label": "DeepSeek",
+          "posted_at": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/liolio67671/status/2132473987733287354",
+          "label": "Lily",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Hydra LabsがClaudeやGeminiなどを7日間無料で試せると告知",
+      "summary": "Hydra Labsは一部のClaude、Gemini、Kimi、DeepSeekなどを7日間無料で使える企画を告知した。画像生成と編集にも言及。確認した本文は途中で省略され、利用上限や期間終了後の扱いは確認できない。",
+      "significance": "複数のモデルを同じ窓口から試せる期間限定の案内。提供条件はHydra Labsの告知による。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/hydralabsai/status/2132466840244809875",
+          "label": "Hydra Labs",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "TOKがGLM-5.3を55%引き、DeepSeek V4.1 Flashを50%引きに",
+      "summary": "API仲介のTOKは、GLM-5.3を100万トークンあたり0.63ドルで55%引き、DeepSeek V4.1 Flashを50%引きと告知した。チャージ額に対し33%の追加クレジットも案内している。期限や値引きの適用範囲は取得本文では確認できない。",
+      "significance": "仲介サービスが提示した価格の例。通常価格への変更や長期の価格動向を示す情報ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/TOKHUB_/status/2132460612256969149",
+          "label": "TOK",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "米連邦機関のサイバー対策見直しを求める指示を第三者が紹介",
+      "summary": "NotGivenItは12月11日署名のNSPM-19について、米連邦の民生機関にサイバー対策の見直しを求め、一部の連邦補助金を受ける州にも基本的な対策を課すと投稿した。取得した本文は途中で省略され、文書原文は今回確認していない。",
+      "significance": "AIに関連するサイバー対策を政府機関がどう見直すかを追う手がかり。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/NotGivenIt/status/2132472692120903802",
+          "label": "NotGivenIt",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "市場解説がBroadcomのAI半導体売上を223億ドルと投稿",
+      "summary": "解説アカウントは、Broadcomの第4四半期AI半導体売上を223億ドル、前年比245%増とし、2027会計年度のAI売上見通しを1250億ドルへ引き上げたと書いた。検索結果にBroadcom自身の発表はなく、数値はこの投稿の記述に限られる。",
+      "significance": "AI向け半導体の売上規模に関する市場投稿。公式の決算資料との照合は済んでいない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/nattalejandre/status/2132474117219864673",
+          "label": "Jason Cooper",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "iZopが動画AI16モデルを同じ指示で比較、最後のフレームに着目",
+      "summary": "Guy Kogen氏は、台詞のある動画生成、商品写真の動画化、動画の部分編集を題材に、課題ごとに同じ指示で16モデルを比較したと投稿した。最後のフレームに予想外の差が出たと説明。照合した本文は途中で省略され、各モデルの詳細な結果は確認できない。",
+      "significance": "動画AIを選ぶとき、全体の印象に加え、指示した対象や細部が最後まで残るかも比較できる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Guy__kogen/status/2132475680067887457",
+          "label": "guy kogen",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "WaveSpeedがKling 4.5 Previewの近日提供を告知",
+      "summary": "WaveSpeedAIはKling 4.5 Previewの近日提供を予告し、45秒という長さを強調した。Adil Alimzhanov氏はHiggsfieldのプレビューで、漫画のコマからアニメ化まで素材なしで6分だったと投稿。実演例であり、両サービスの提供開始日は示されていない。",
+      "significance": "長めの動画を作るプレビューの提供先が増える見込み。処理時間は一つの実演例に基づく。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/wavespeed_ai/status/2132368506364535084",
+          "label": "WaveSpeedAI",
+          "posted_at": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/adilinthewild/status/2132317680632009024",
+          "label": "Adil Alimzhanov",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "映像制作者JINがKling 4.5とAstra 6.3の画風を公開",
+      "summary": "映像制作者のJIN氏は、Kling 4.5とAstra 6.3を使い、約1年かけて目指してきたスタイルを実現したと作例を公開した。本人はTapnowのクリエイターKF氏を元の表現の作者として挙げ、模倣したスタイルだと説明した。",
+      "significance": "制作に使ったモデルと、画風の参照元を明示した作例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/akuai33/status/2132032184437637246",
+          "label": "JIN",
+          "posted_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "VeeaとNovaGen Longevityが長寿分野との結合戦略を提示",
+      "summary": "市場アカウントは、VeeaとNovaGen Longevityが技術インフラと個別化医療、長寿研究を組み合わせる戦略を示したと伝え、関連報道へのリンクを付けた。試験結果の発表ではなく、提案段階の説明である。",
+      "significance": "インフラ企業と長寿分野の接続話だが、研究プロトコルや試験開始は確認できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/bullishstockspr/status/2132475702553592239",
+          "label": "Bullish Stocks_PR",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿11件の本文と日付を照合し、9件を掲載しました。動画プレビューの重複と、取得本文では確認できない数値や条件を省きました。AIエージェント、ロボット・エネルギー、バイオ・生命科学は掲載なしです。",
+  "generated_at": "2026-12-14T23:00:29.260935+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "8a60d74a-5479-43fc-8e4a-673a470e0a00",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-13"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 9,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
