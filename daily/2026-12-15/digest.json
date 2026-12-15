@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-15",
+  "overview": "12月15日のX検索では、ArenaによるDeepSeek V4.1 Flashのコード評価首位とOpenCodeの無料提供、Nvidiaの対中出荷停止と大口の支払い猶予、Kling 4.5の制作者検証、KreaとSunraの動画API価格、LyellのCAR-T中間データが確認できた。ロボットや長寿の実体ある一次情報はほぼなかった。",
+  "items": [
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "ArenaがDeepSeek V4.1 Flashをコード評価のオープン首位とし、OpenCodeが無料提供",
+      "summary": "ArenaはCode Arena: WebDevでDeepSeek-V4.1-Flash-20261214（Max）がオープンモデル1位、1701点でKimi K3.1 Pro（Max）を19点上回ったと発表した。全体ではGemini Hydrogenと1701点で17位タイ。前回版比は+45点。OpenCodeは同モデルを無料で使えると告知した。",
+      "significance": "コード生成の公開モデル比較でDeepSeekがKimiを上回った。開発者はOpenCode上で追加料金なしに試せる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/arena/status/2132634259651498300",
+          "label": "Arena.ai",
+          "posted_at": "2026-12-15"
+        },
+        {
+          "url": "https://x.com/opencode/status/2132808706794668426",
+          "label": "OpenCode",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "投稿者がAnthropic社内エージェントの書類作業増大を紹介",
+      "summary": "Mirza Aamirは、Anthropicが当日公開した社内エージェント報告として、あるチームが簡単な依頼に台本や計画書を課し、1日で別エージェントへ許可を61435回求めたと書いた。10月は約43000体が同時稼働し社員は約5300人で、投稿はメッセージ量が増産を過大に見せると報告の記述を引いている。",
+      "significance": "大規模な社内エージェント運用では、自律作業が手続きを増やし、活動量と生産性は一致しない可能性がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/MirzaAamir/status/2132837134075838726",
+          "label": "Mirza Aamir",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "利用者がClaude Code上位プランの使用制限を不具合として指摘",
+      "summary": "Saloniは、月200ドルのClaude Codeプランが約1週間、20ドル相当まで絞られているように感じると書き、使用上限の不具合解消かOpus 5.6の早期提供をAnthropicに求めている。Anthropic自身の確認投稿は今回の結果にない。",
+      "significance": "有料のコーディングエージェントでは、プラン表示と実際の利用枠のずれが作業継続に直結する。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/saloniiio/status/2132823274627461267",
+          "label": "Saloni",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "投稿者がAnthropicの沈黙からOpus 5.6の準備を推測",
+      "summary": "Leon Linは、Anthropic周辺が静かだとして、Opus 5.6を当日リリースする準備ではないかと投稿した。発表日時や仕様を示す公式告知は検索結果に含まれない。",
+      "significance": "次期Claudeの時期は未確認のまま、開発者の待機と制限不満が同時に広がっている。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/LexnLin/status/2132802030150255067",
+          "label": "Leon Lin",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "FTがNvidiaのAmazonとMeta向けAIチップ支払い猶予を報道",
+      "summary": "Financial Timesは、NvidiaがAmazonに数百億ドル規模のAIチップ代金を364日以内に支払う契約を結び、別契約でMetaのGPU代金に90日の猶予を与えたと独占報道した。出荷そのものの発表ではない。",
+      "significance": "大口クラウドのAIチップ調達は、代金の支払いサイトも含めて供給条件を見る必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/FT/status/2132739190248911311",
+          "label": "Financial Times",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "ReutersがNvidiaによる対中AIチップ出荷の停止を報道",
+      "summary": "Reutersは、Nvidiaが米輸出規制に適合する複数のAIチップについて、中国顧客への出荷を停止すると伝えたと報じた。販売最大化から転じた大きな方針変更だと同社は記している。Nvidia公式アカウントの投稿は結果にない。",
+      "significance": "規制適合品でも対中供給が止まれば、中国向けAI計算資源の調達計画に影響する。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Reuters/status/2132712132856709349",
+          "label": "Reuters",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "投稿者がNVIDIAのSoloSpecによるローカルLLM高速化を解説",
+      "summary": "Oliverは、NVIDIAがSoloSpecを公開し、別のドラフトモデルなしで品質を落とさず高速化したと説明した。Qwen3.8-27BのNVFP4はGB300で1016トークン/秒、DGX Sparkでは平均3.65倍速という。対象は同モデルに加えNemotron-3.5-Lightning-30B-A3BとDiffusionGemma-26Bで、現時点ではBlackwellかDGXが必要だとしている。",
+      "significance": "推測デコード用の第二モデルを省ける一方、投稿の数値は対応GPU上の結果として読む必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/oliviscusAI/status/2132812928965566859",
+          "label": "Oliver",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "投稿者がBairdによるMicronのOutperform継続とHBM見通しを紹介",
+      "summary": "John P. Huffmanは、BairdがMicronをOutperformで再確認し、目標株価1520ドルを維持したと書いた。根拠として2027年のサーバDRAM需要成長が供給を大きく上回り、HBMの価格と製品構成も改善するとの見方を紹介している。アナリスト目標であり株価の確定値ではない。",
+      "significance": "AI計算ではGPUに加え、HBMとサーバDRAMの需給が次の制約として注目されている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Jpguylb4295/status/2132836763991212509",
+          "label": "John P. Huffman",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "KreaがSeedance 2.5などのマークアップなしAPIを公開",
+      "summary": "Kreaは新APIを発表し、Seedance 2.5やNano Banana 3など上位モデルをマークアップ0%で提供し、エージェントへ一つのプロンプトで組み込めるとした。開始用に5ドル分のプロモもある。Samantha Russoは、Seedance 2.5で5秒動画1000本（720p）がKreaで1160ドル、Runwayで1500ドル、KIEで1580ドルだと比較した。",
+      "significance": "同じ動画モデルでも経由APIで費用が変わり、エージェントへの組み込みコストを比べやすくなった。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/krea_ai/status/2132517238812844488",
+          "label": "Krea",
+          "posted_at": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/sammyrusso03/status/2132811390775939368",
+          "label": "Samantha Russo",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Sunraが動画・画像APIを最大30%引き下げ",
+      "summary": "SunraはAPI価格を全利用者向けに元値から最大30%下げ、業界最安になったと発表した。例示はSeedance 2.5が秒0.082ドル、HappyWanが秒0.035ドル、Nano Banana 3が画像0.024ドル、GPT Image 2.6が画像0.015ドル。",
+      "significance": "動画生成を大量に呼ぶ開発者は、モデル性能だけでなく秒単価と画像単価を比較対象にできる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/sunra_ai/status/2132522848807956851",
+          "label": "Sunra",
+          "posted_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "制作者がKling 4.5プレビューで絵柄の一貫した動画化を検証",
+      "summary": "Jeff.StudioはKling 4.5プレビューで見た目の一貫性を保てたと投稿した。OyuはMidjourneyのキービジュアルをKling 4.5で動かし、Astra 6.3とSuno 6.1も併用した制作過程を示している。いずれも制作者の実験で、Kling公式の仕様発表ではない。",
+      "significance": "静止画の絵柄を動画へ持ち越す実用テストが進み、アニメや短編の制作手順が具体化している。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/The_3spy_Studio/status/2132577110619463729",
+          "label": "Jeff.Studio",
+          "posted_at": "2026-12-14"
+        },
+        {
+          "url": "https://x.com/Oyu_Noi/status/2132696028092715264",
+          "label": "Oyu",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "投稿がLyellのCAR-T試験PiNACLEの中間更新を整理",
+      "summary": "BioConvictionはLyellの12月15日8-Kを整理した。評価可能例は44→75、全奏効91%（40/44）→92%（69/75）、CR 77%（34/44）→79%（59/75）。12カ月CR持続推定は75%→71%、PFS推定は63%→64%。Grade≥3 ICANSは9%（5/58）→13%（11/82）、CRSは0%。単群の中間データで、完全なpivotalは2027年半ば、BLAは2027年後半の見通し。",
+      "significance": "症例を増やしても奏効率は高い一方、CRの持続推定は下がり、重い神経毒性は増えた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Hooks_JP/status/2132835907019440409",
+          "label": "BioConviction",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "投稿がPrime MedicineのWilson病治験と申請計画を整理",
+      "summary": "Daniel Millerは、Prime MedicineがWilson病のPM577aで第1/2相の初回患者に投与し、AATDのPM647はFDAがINDを認め、慢性肉芽腫症のPM359は2027年上期のBLA提出を目標にしていると書いた。11月の調達で純額約1億3470万ドル、資金は2027年までとの説明で、肝臓プログラムの初の体内臨床データは2027年見込みだとしている。",
+      "significance": "プライム編集はヒト試験段階に入ったが、有効性の判断は2027年のデータ待ちとなる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/TJChasinBandz/status/2132832785517961464",
+          "label": "Daniel Miller",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "collection_note": "2026-12-14から12-16までをTopで各10件、指定3クエリのみ検索した。05はロボット交流の呼びかけが中心で、ロボット・電池・核融合の研究や試作はなかった。06は長寿の具体的な研究発表がなく、250年寿命は未証明だとする一般論のみ。Soraは人名投稿で動画モデルではなかった。NvidiaとLyell、Primeの項目は報道・第三者整理で、当事者公式投稿は結果にない。",
+  "generated_at": "2026-12-15T22:58:27.903602+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "913426dd-3929-473a-8142-d76b73ed4447",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-14",
+        "2026-12-13"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 13,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
