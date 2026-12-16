@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-16",
+  "overview": "既出の原投稿と重なる1件を除き、8件を掲載。開発者Walid氏が画面を見るオープンエージェントFreefallを公開／ChatGPTのChatとWorkの利用枠統合に利用者が反対／第三者投稿がGrok Bot定型処理の2倍速とトークン30%減を紹介",
+  "items": [
+    {
+      "category": "03-ai-agents",
+      "headline": "開発者Walid氏が画面を見るオープンエージェントFreefallを公開",
+      "summary": "開発者のWalid氏は、音声で指示を受けながら画面を見て操作するオープンソースのエージェントFreefallを紹介した。Astra 6.3とFable 5.2で開発し、任意のモデルで動かせると述べている。",
+      "significance": "音声と画面操作を組み合わせる開発者の実装例。対応モデルの範囲や操作精度は今回の投稿では検証されていない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/WalidBou07/status/2132636600739778992",
+          "label": "Walid",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "ChatGPTのChatとWorkの利用枠統合に利用者が反対",
+      "summary": "Ivy Sterling氏は、ChatGPT PlusのChatとWorkの利用枠が統合されるとして、利用者への影響を問題視した。今回確認したのは利用者の投稿で、OpenAIの正式告知や適用範囲は確認できない。",
+      "significance": "有料枠の分け方は、日常の対話と長い作業のどちらを優先できるかに直結する。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ivy_sterli28441/status/2133078408179425519",
+          "label": "Ivy Sterling",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "第三者投稿がGrok Bot定型処理の2倍速とトークン30%減を紹介",
+      "summary": "Mr.A氏は、Grok Botの12月15日コードモード更新について、定型処理が2倍速くなり複雑タスクのトークンが30%少ないとするXFreeze氏の整理を紹介した。同整理の過去分は、9月の平均利用が約10%増、11月13日に約7%、11月26日にさらに11%としている。xAI公式の投稿は結果にない。",
+      "significance": "毎日回すエージェントでは、速度とトークン効率が同じ予算で処理できる量を左右する。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/aiqing616919/status/2133196770473607281",
+          "label": "Mr.A",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "SemiAnalysisがOpenAIのJalapeñoチップの電力効率結果を投稿",
+      "summary": "SemiAnalysisは、OpenAIが自社AIチップJalapeñoをエージェント向け推論評価AgentXへ初めて提出し、NVIDIA Vera Rubin NVL72に対して消費電力あたりの性能が最大17倍だったと投稿した。比較条件や対象モデルの詳細は取得本文では確認できない。",
+      "significance": "AI推論用の自社チップを電力効率で比較した報告。最大値がどの条件で出たかは評価の詳細を確認する必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/SemiAnalysis_/status/2132922319513239687",
+          "label": "SemiAnalysis",
+          "posted_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "市場投稿がトランプ氏の対中半導体輸出拡大の意向を伝える",
+      "summary": "WallStreetBetsは、トランプ氏が米国チップの輸出拡大に前向きだとする中国側の発言の後、AMDの時価総額が540億ドル増えたと投稿した。Bearlovesbull氏は新華社を引き、習近平氏との会談で追加輸出の意欲を示したと書き、輸出規制の変更はまだ確認されていないと明記した。",
+      "significance": "今回確認したのは輸出拡大の意向を伝える市場投稿。輸出規制や許可条件の変更は確認できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/wallstreetbets/status/2133199330706174284",
+          "label": "WallStreetBets",
+          "posted_at": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/Bearlovesbull/status/2133177253362085994",
+          "label": "Bearlovesbull",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "投稿者がSeedance 2.6の公開予定とKling 4.5プレビューに言及",
+      "summary": "David Ko氏は12月15日の投稿で、Seedance 2.6の公開が翌日と伝え、映像例を掲載した。Maino.aiもSeedance 2.6とKling 4.5のプレビューに言及した。提供元の発表や実際の提供開始は今回確認できない。",
+      "significance": "動画制作で関心を集めているモデル名と作例を追う手がかり。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/kodavid/status/2132943411242299594",
+          "label": "David Ko",
+          "posted_at": "2026-12-15"
+        },
+        {
+          "url": "https://x.com/Maino_martech/status/2133129413231538658",
+          "label": "Maino.ai",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "制作者がKling 4.5で短編アニメと猫の動画を公開",
+      "summary": "enji vi氏は短編「Prince Rama and the Demon Lord」をKling 4.5とAstra 6.3で制作した動画を投稿した。keshi氏もKling 4.5 Previewで猫の動画を公開している。いずれも制作者自身の作品紹介で、Kling公式のリリース告知ではない。",
+      "significance": "仕様の文言より、短い完成動画でプレビュー時点の画作りを確認できる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/original_ngv/status/2133135017077506329",
+          "label": "enji vi",
+          "posted_at": "2026-12-16"
+        },
+        {
+          "url": "https://x.com/keshiAIart/status/2133171658609529057",
+          "label": "keshi",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "ScioScientificが卵巣老化と閉経を遅らせる研究記事を共有",
+      "summary": "ScioScientificは、長寿研究が卵巣の老化に注目し、将来、閉経を遅らせられるかを探っていると投稿した。解説記事へのリンクを共有しており、取得した本文に臨床試験の結果はない。",
+      "significance": "長寿の話題が、寿命全般に加え女性の生殖老化という具体的な問いへ広がっている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ScioScientific/status/2133170360161837330",
+          "label": "ScioScientific LLC",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿12件の本文と日付を照合し、9件を掲載しました。根拠が限られる軍事調達・予算の投稿と、取得本文では契約内容を確認できなかった市況投稿は収録していません。",
+  "generated_at": "2026-12-16T23:02:07.814260+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "0b9b78f2-797e-4037-ab49-f9a7d120a7c7",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-15",
+        "2026-12-14"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [
+        {
+          "category": "02-chinese-ai-tech",
+          "headline": "DeepSeekの新FlashがArenaのWeb開発評価で公開モデル首位",
+          "summary": "Arena.aiはDeepSeek-V4.1-Flash-20261214（Max）がCode ArenaのWebDev部門で1701点を獲得し、公開モデルの首位になったと発表した。従来首位のKimi K3.1 Pro（Max）を19点上回った。全モデルを含む順位は取得本文では確認できない。",
+          "significance": "Web開発に絞った外部評価で、DeepSeekとKimiの性能を同じ指標で比べられる。",
+          "status": "official",
+          "sources": [
+            {
+              "url": "https://x.com/arena/status/2132634259651498300",
+              "label": "Arena.ai",
+              "posted_at": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "retained_items": 8,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
