@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-17",
+  "overview": "ReutersがSpaceXとBroadcomのAIチップ開発を報道。Anthropicの科学ポッドキャスト、ModernaとMerckの臨床試験、CapCutでのKlingプレビューに関する投稿も取り上げました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "投稿者がGLMとGPT-6系の無料利用枠を紹介",
+      "summary": "kaize氏は、無料で試せるAIモデルの一覧を投稿した。本文ではGLM 5.4と5.3、12月17日から日次無料枠があるというGPT-6.3 AstraとGPT-6.2 Solを紹介。取得した本文は途中で省略され、各枠の終了日や提供条件の全体は確認できない。",
+      "significance": "短期の試用先を探す手がかり。各枠の詳しい条件は提供元の案内を確認する必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/0x_kaize/status/2133296438616756667",
+          "label": "kaize",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Theo Uscidda氏がDeepMindのGeminiセキュリティチームへ参加",
+      "summary": "本人が、Google DeepMindのGeminiセキュリティチームの研究科学者として参加したと投稿した。当面の拠点はチューリッヒだという。新しいGeminiのモデル発表ではない。",
+      "significance": "主要モデルの安全対策に、当事者自身が語る人員の動きが続いている。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/theo_uscidda/status/2133213342755926239",
+          "label": "Theo Uscidda",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Anthropicが科学発見を扱うポッドキャスト回を公開",
+      "summary": "Anthropic公式は、AIが一世紀分の科学の進展を十年に圧縮できるかを、それに取り組む科学者と最初の知見の一つとともに紹介する回を公開した。本文に具体的な数値や論文名はない。",
+      "significance": "ラボが、研究を速める取り組みを一般向けの音声で説明し始めた。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2133219165183918547",
+          "label": "Anthropic",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "ReutersがSpaceXとBroadcomのAIチップ開発を報道",
+      "summary": "Reutersは12月16日、二つの情報源として、SpaceXがBroadcomとAIチップを開発しており、Nvidiaへの依存を下げ得る動きだと伝えた。SpaceXとBroadcom本人の投稿は結果にない。",
+      "significance": "大規模計算の自社チップ化が、宇宙企業にも及ぶ可能性が報道段階で出た。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Reuters/status/2133308690346479943",
+          "label": "Reuters",
+          "posted_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Tickrが12月1日以降のMicronとNvidiaの先物の値動きを比較",
+      "summary": "Tickrは12月1日以降、Micronの無期限先物が16.7%上昇し、Nvidiaの無期限先物が17.4%下落したと投稿した。取得した本文は数字の根拠となる取引所や、値動きの理由を示す前に省略されている。",
+      "significance": "同じAI半導体関連でも、銘柄によって値動きが異なるとする市場の観測。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Tickr_co/status/2133548271754949087",
+          "label": "Tickr",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Neuron NetworkがAMDとNvidiaのGPU約30基で推論設備を構築中",
+      "summary": "Neuron Networkは、手元にあるAMDとNvidiaのGPU約30基を使い、ネットワーク上でAIモデルを動かすための設備を組み立てていると投稿した。取得した本文に、稼働開始日や同時処理能力は示されていない。",
+      "significance": "異なるメーカーのGPUを使った推論設備の構築例。稼働結果は今後の発信を待つ段階。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NeuronNetworkAI/status/2133550224748462359",
+          "label": "Neuron",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "ロボット自作を学べるGitHub公開プロジェクトを投稿者が紹介",
+      "summary": "anstap氏は、ロボット工学を学ぶためのGitHubプロジェクトを紹介した。ロボット、電子基板、3Dプリントに触れ、例として文章からCADデータを作る技術を挙げた。取得した本文は途中までで、一覧の全体は確認できない。",
+      "significance": "ロボットや電子工作を公開実装から学ぶための手がかり。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/anstapnever/status/2133561374139887699",
+          "label": "anstap",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "CogniPharmがヒトの寿命延長はまだ未実証だと整理",
+      "summary": "CogniPharmは、ヒトで寿命の延長を実証する段階にはまだ遠いと投稿した。AIが仮説を出し、予測を検証して実験結果から学ぶことで、長寿研究がどれだけ速まるかを問い、関連する記事へのリンクを載せた。",
+      "significance": "長寿では期待と、人での実証はまだ先だという線引きが同じ投稿にある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/cognipharm/status/2133354796505571413",
+          "label": "CogniPharm",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "ModernaとMerckの第2相がん試験、計画どおり最終解析へ",
+      "summary": "ModernaはMerckと共同で、第2相試験INTerpath-005が臨床開発を拡大する基準を満たし、計画で定めた有効性の最終解析に進むと発表した。今回照合した本文には最終的な有効性の数値は示されていない。",
+      "significance": "臨床試験の進捗を示す発表。治療効果は最終解析の結果を待つ段階。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/moderna_tx/status/2133530829208883643",
+          "label": "Moderna",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kling 4.5 PreviewがCapCut Webに加わったと投稿者が紹介",
+      "summary": "EMMA MORGAN氏は、Kling 4.5 PreviewがCapCut Webで使えるようになったと投稿。カメラの動きの指示、大きな動作、速い動きの中での位置関係が改善されたと紹介した。取得した本文は途中で省略され、料金や最大生成時間は確認できない。",
+      "significance": "動画制作でカメラワークを重視する人が、対応状況を確認する手がかり。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Morgan__Ai/status/2133530446994849854",
+          "label": "EMMA MORGAN",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "IOmir StudioがKling 4.0 Flashで作った映像を公開",
+      "summary": "IOmir StudioはKling 4.0 Flashで生成した映像を公開した。複数の動画生成モデルを使っても、一貫した登場人物の世界観を保てる点を特徴として挙げた。地域別の提供状況は取得した本文では確認できない。",
+      "significance": "複数の動画モデルを使い分けつつ、同じキャラクターを使って制作する例。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/IOmirStudio/status/2133560601406239070",
+          "label": "IOmirStudio",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "collection_note": "検索は3回。原投稿で確認できた内容をもとに、公式発表、報道、個人の紹介を区別しました。取得本文が途中で省略された投稿では、確認できない仕様、価格、時期を省きました。",
+  "generated_at": "2026-12-17T22:56:27.274078+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "af719817-968a-4b57-b6a6-cbeaa28e078a",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-16",
+        "2026-12-15"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 11,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
