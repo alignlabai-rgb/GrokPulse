@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-18",
+  "overview": "Artificial AnalysisがAI評価をv5.1に更新。米国の先端半導体生産を巡る発言、華為の出荷目標に関する報道、TAEの核融合事業、KlingやRunwayの短編制作例も取り上げました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "Artificial AnalysisがAIモデル評価を更新、上位3モデルの順位は同じ",
+      "summary": "Artificial Analysisは知能指数v5.1を公開した。物理の評価項目FrontierPhysicsを加え、AutomationBench-AAとGDP.pdfも更新した。全モデルの得点は平均で約3点下がったが、上位3モデルの順序は変わらなかったという。",
+      "significance": "評価項目が変わったため、旧版と新版の得点差をそのままモデル性能の変化とは読めない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/ArtificialAnlys/status/2133923479317524905",
+          "label": "Artificial Analysis",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "FAYFOがHUMAN Security報告を紹介、エージェント流入は前年比7,851%増",
+      "summary": "FAYFO Mediaは、HUMAN Securityの報告として2025年のAIエージェントとエージェント型ブラウザのトラフィックが前年比7,851%増だったと伝えた。増加は小さい起点からで、エージェントは購入前にサイト、レビュー、ディレクトリを横断して事業者を調べるとしている。",
+      "significance": "エージェントが購買前の調査主体になりつつある、という第三者集計が示された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/fayfoai/status/2133925559126147145",
+          "label": "FAYFO Media",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "ラトニック商務長官、必要先端チップの40–50%を米国内製造へ",
+      "summary": "米国商務長官ハワード・ラトニックは、政権発足前は先端半導体がほぼ国内生産されず台湾依存だったとしたうえで、今は必要な先端チップの40–50%を米国内で製造する軌道にあると投稿した。達成済み比率ではなく見通しとして述べている。",
+      "significance": "先端半導体の供給地を政策目標の比率で示す公式発言で、製造拠点の議論に関わる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/howardlutnick/status/2133918705721487377",
+          "label": "Howard Lutnick",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Kalshiがロイターを引用、華為は2027年にAIチップ200万個を目指す",
+      "summary": "Kalshiはロイター報道として、華為が2027年にAIチップ出荷を倍増して200万個とし、Nvidiaに対抗する狙いだと投稿した。今回の検索結果に華為公式の発表は含まれず、計画として伝えられた数値である。",
+      "significance": "中国勢のAI半導体について、2027年の出荷目標が具体数量で第三者経由で示された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Kalshi/status/2133891389733675133",
+          "label": "Kalshi",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "核融合のTAE Technologiesが上場企業の一部になると表明",
+      "summary": "TAE Technologiesは、上場企業の一部として新たな段階に入ると発表した。核融合エネルギーと電力管理などの実用化を目指すと説明。照合した投稿は途中で省略され、相手先や手続きの日程は確認できない。",
+      "significance": "核融合の実用化を掲げる企業の組織面の動き。今回の投稿に発電や運転の新たな実績は示されていない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/TAE/status/2133629382727962794",
+          "label": "TAE Technologies",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "制作者ojijiがKling 4.5 Previewで作ったメカの短編を公開",
+      "summary": "制作者のojiji氏が、Kling 4.5 Previewで作ったメカの映像を投稿した。制作に使ったモデル名を示しており、公開時期や生成条件などの詳細には触れていない。",
+      "significance": "Klingのプレビュー版でどのような映像が作られているか見られる制作例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ojiji2025/status/2133690754421915882",
+          "label": "ojiji",
+          "posted_at": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Luc氏がGPT-6.3 AstraとRunwayで25秒・22カットの短編を公開",
+      "summary": "Luc BerkefeldはGPT-6.3 AstraとRunwayを組み合わせ、22カット、25秒で9つの命を描く短編を公開した。0:05の雨粒に結末を隠したと説明し、数カ月前ならアニメスタジオの仕事だったと述べている。提供元の公式リリースではない。",
+      "significance": "動画モデル単体ではなく、言語モデルとRunwayを組む短編制作の実例が示された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/LucBerkefeld/status/2133865728541417887",
+          "label": "Luc Berkefeld",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の本文と日付を照合し、取得した本文で確認できる範囲に絞りました。長寿とバイオのカテゴリは掲載なしです。",
+  "generated_at": "2026-12-18T23:05:18.329714+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "6db9417b-7c5f-4dd6-8054-2e15ef48fb74",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-17",
+        "2026-12-16"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 7,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
