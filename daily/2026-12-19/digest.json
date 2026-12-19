@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-19",
+  "overview": "Anthropicが次期OpusでのAI研究利用の制限を発表。NVIDIAのコード開発向けモデル、インド企業による半導体設計、Metaの動画生成モデルに関する投稿などを取り上げました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "Anthropicが次期OpusでLLM事前学習の研究利用を制限",
+      "summary": "Anthropic共同創業者のSam McCandlish氏は、次期OpusからClaudeを使った大規模言語モデルの事前学習研究を制限すると発表した。Claudeのアプリでは、制限に該当すると旧モデルへ切り替わると説明した。取得した本文からAPI側の扱いは確認できない。",
+      "significance": "AIの開発研究にClaudeを使える範囲が変わる。変更の適用は次期Opusからとされている。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+          "label": "Sam McCandlish",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "12月18日のまとめがClaude ConjecturesとOpenAI利用者数を列挙",
+      "summary": "@BLUE_HSは12月18日の流れとして、AnthropicのClaude Conjectures公開、OpenAIの週間利用者12億人（90%超が無料）、音声・画面AI（Quick Write、Inkling）、Suno Spin、Mistral 5プレビューを一つの投稿にまとめている。各社の原文はこの検索結果にない。",
+      "significance": "主要モデルの利用規模と新機能名を一度に追えるが、数値は投稿者の二次要約である。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/BLUE_HS/status/2134288888583921972",
+          "label": "강문구 (Kang Moon Goo)",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Anthropicで約4.3万のAIエージェントが同時稼働と第三者が投稿",
+      "summary": "Jyopst氏は、Anthropicの10月時点の社内データとして、約4.3万のAIエージェントが同時稼働し、人間の社員は5300人だったと投稿した。社内の公開チャンネルやコード変更でAIの比率が高いとも記述した。Anthropic自身の発表は今回確認できていない。",
+      "significance": "企業内のエージェント運用規模に関する第三者の主張。数字の定義や集計範囲は未確認。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/Jyopst9/status/2134288491140075937",
+          "label": "Jyopst",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "NVIDIAのWei Ping氏がコード開発向けのNemotron Cascade 3を紹介",
+      "summary": "Wei Ping氏は、総パラメータ300億のMoEモデルNemotron Cascade 3を紹介した。1トークンあたり有効なパラメータは30億で、複数の手順を伴うコード開発で高い性能を出せると説明した。照合した本文は途中で省略され、重みの公開状況は確認できない。",
+      "significance": "複数の開発作業をAIに任せるためのモデル。性能値や利用条件は発表資料での確認が必要。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/_weiping/status/2134074016571027905",
+          "label": "Wei Ping",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "NVIDIAのジェンセン・フアン氏が講演でAIエージェントと仕事の変化に言及",
+      "summary": "zumi氏が、NVIDIAのジェンセン・フアンCEOが学生向けの講演で、AIエージェントがソフトウェアの中心になり、仕事が変わって新しい職種も生まれるとの見方を示したと紹介した。取得した本文では雇用に関する個別の数値は確認できない。",
+      "significance": "AIが仕事の内容をどう変えるかについての経営者の見通しとして紹介された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/0xzumii/status/2134285160715592025",
+          "label": "zumi",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "インド電子IT相が国内企業のAI・車載チップ設計を紹介",
+      "summary": "アシュウィニ・ヴァイシュナウ氏は、健康モニタリング、自動車、LEDドライバ、AI、ブロードバンド、IoT向けチップをインド企業が世界向けに設計していると投稿した。製造開始ではなく設計の進捗としての発信。",
+      "significance": "半導体設計の担い手が広がる政策メッセージで、供給網の分散を見る材料になる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/AshwiniVaishnaw/status/2134139099581948064",
+          "label": "Ashwini Vaishnaw",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "マスク氏が人型ロボットの生産性は人間の5倍以上と言及",
+      "summary": "SMXは、イーロン・マスク氏が、人型ロボットが休憩せず人より速く動けるなら、生産性が人の5倍以上になり得ると述べたと伝えた。この投稿に、実際の稼働時間や生産性を測定したデータはない。",
+      "significance": "長時間稼働を仮定した見通し。実機の導入効果を示すには、停止時間や作業速度の実測が必要。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/iam_smx/status/2134253429501653289",
+          "label": "SMX",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "MetaのMuse Video 2をAI Pillar Hubが紹介、音声付きの動画を生成",
+      "summary": "AI Pillar Hubは、MetaのMuse Video 2が文章、画像、音声、既存映像を使って音声付きの動画を作れると紹介した。4〜30秒、720pに対応し、Adobe Firefly、fal、Higgsfield、Runway経由で使えるという。Metaの正式案内は今回確認できない。",
+      "significance": "動画と音声を一緒に作る機能と、試せるサービスの候補を伝える第三者の紹介。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/AiPillarHub/status/2134287942931644645",
+          "label": "AI Pillar Hub",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "Audit Scienceに査読で見つからなかった指摘があると投稿者が紹介",
+      "summary": "Marcus Buffett氏は、Audit Scienceに査読で見つからなかった重大な指摘が2232件あると投稿した。具体的な論文や指摘の集計方法は投稿で示されていない。",
+      "significance": "生命科学の論文を公開後に点検する動きに関する投稿。件数の妥当性は集計の内訳で判断する必要がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/MarcusBuffett/status/2134027660137205961",
+          "label": "Marcus Buffett",
+          "posted_at": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。保存できた原投稿の本文と日付を照合しました。一部の投稿は取得できなかったため、確認できた出典で記事を構成しています。",
+  "generated_at": "2026-12-19T23:05:10.757886+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "700344f3-ab7f-4de1-ad61-67c8c0a1aef3",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-18",
+        "2026-12-17"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 9,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
