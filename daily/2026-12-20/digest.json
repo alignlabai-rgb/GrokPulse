@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-20",
+  "overview": "老化研究の助成で新たに参加した科学者、インドの半導体設計、ロボット学習への人の実演活用、エージェントの記録と監査、Klingの映像制作例を取り上げました。",
+  "items": [
+    {
+      "category": "06-longevity",
+      "headline": "Norn Group、老化研究の助成先の約5人に1人が分野に新規参入",
+      "summary": "Norn Groupは、Impetus Grantsの最初の3回で助成した科学者の約5人に1人が老化研究に初めて参加したと投稿した。遺伝学、免疫学、生物物理学などの専門知識を持つ約30人が加わったと説明している。",
+      "significance": "老化研究の助成を通じ、周辺分野から参加した研究者の規模を示す主催側の報告。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NornGroup/status/2134106484690579588",
+          "label": "Norn Group",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Aleksa Gordić氏がNVIDIA退職を否定、Nemotronチーム所属と説明",
+      "summary": "Aleksa Gordić氏は12月19日の投稿で、NVIDIAを退職しておらず、Nemotronの事前学習チームに所属していると説明した。AIの開発を加速し、利用の裾野を広げたいとも述べた。",
+      "significance": "退職の観測に対し、本人が現在の所属を示した。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/gordic_aleksa/status/2134324419959140404",
+          "label": "Aleksa Gordić",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "インドの半導体設計10件の公表をアカウントが伝達、12nmを含む",
+      "summary": "IndianTechは、インドが12nmを含む国産半導体の設計10件を公表したと投稿した。Semicon 2.0で半導体設計企業200社を目指すとも記述。取得した本文は途中で省略されており、政府の発表原文は今回確認できていない。",
+      "significance": "インドの半導体政策のうち、国内企業による設計の動きを伝える第三者の投稿。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/IndianTech4U/status/2134554306644967505",
+          "label": "IndianTech",
+          "posted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "BullRushがCitadel Securitiesの見方を紹介、企業のAI支出に回復の兆し",
+      "summary": "BullRushはCitadel Securitiesの見方として、企業のAI予算が4カ月横ばいだった後に増え始め、上位モデルへの支払いが増え、GPUの調達も厳しいと投稿した。取得した本文は途中で省略され、支出額やGPUの賃貸価格は確認できない。",
+      "significance": "企業のAI支出を巡る市場の見方。金額や増加率は調査原文の確認が必要。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/BullRush__/status/2134306692993048767",
+          "label": "BullRush",
+          "posted_at": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "韓国RLWRLDが人の作業映像をNVIDIA Cosmos 3でロボット学習データ化",
+      "summary": "Summer Roh氏はNVIDIA AI Day Seoulで、韓国のRLWRLDが人の実演をNVIDIA Cosmos 3によりロボットの学習データへ変える取り組みを見たと投稿した。実機と遠隔操作に頼る収集を減らし、時間と費用を下げ得るという。一般発売の告知ではなく、現地での紹介である。",
+      "significance": "ロボット学習で高い実機データのコストを、映像と世界モデルで下げる試みとして伝えられた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/summerrexe/status/2134523905734041923",
+          "label": "Summer Roh",
+          "posted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "OpenAIのエージェント調査を第三者が紹介、行動の把握に課題",
+      "summary": "Resh Consultancyは、OpenAIの研究でエージェントの行動が43%のケースで把握しきれず、エージェントが報告した判断は半分弱だったと紹介した。今回照合した投稿は途中までで、評価対象や集計方法は確認できない。",
+      "significance": "エージェントが行った操作を後から確認できるよう、記録と監査を設計する論点につながる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/RevVijay/status/2134649161093914934",
+          "label": "resh-ai",
+          "posted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kling 4.5の短編とMidjourney併用の制作例を利用者が紹介",
+      "summary": "Timeless氏はKling 4.5で制作した短い映像を公開した。別の投稿者はMidjourney V9とKling 4.5を組み合わせ、一人でアニメを制作できると述べた。制作工数や費用について比較できる検証結果は示されていない。",
+      "significance": "Kling単体の映像と、画像生成と動画生成を組み合わせる制作方法を追える。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Timeless_aiart/status/2134621807831638143",
+          "label": "Timeless",
+          "posted_at": "2026-12-20"
+        },
+        {
+          "url": "https://x.com/_The_AiGuy/status/2134648582926147610",
+          "label": "AI Guy",
+          "posted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "独自AIチップの採用がNVIDIAのオープンソース重視に影響との見方",
+      "summary": "Lisan al Gaibのアカウントは、クラウド大手やAI研究所が独自チップに移りつつあるため、NVIDIAがオープンソースを重視しているとの見方を投稿した。具体的な採用事例やNVIDIA自身の説明は示されていない。",
+      "significance": "NVIDIAの方針を、独自チップとの競争から説明した個人の見方。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/scaling01/status/2134475836673654918",
+          "label": "Lisan al Gaib",
+          "posted_at": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。確認できた原投稿の本文と日付に基づいて編集しました。取得範囲の外にある投稿、重複する話題、出典から確認できない数値は除きました。",
+  "generated_at": "2026-12-20T22:56:51.357345+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "86bb5679-bb1f-4810-8c34-61a67178d8a7",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-19",
+        "2026-12-18"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 8,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
