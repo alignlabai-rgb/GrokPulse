@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-21",
+  "overview": "GPT-6.3 Astraの需要増とGPT-Adaの限定提供に関する投稿を紹介。米上院の半導体輸出規制案、人型ロボットの市場見通し、老化の測り方、ALS試験の進捗も取り上げました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "GPT-6.3 Astraの需要急増に対応し処理能力を増やしたとTibo氏が投稿",
+      "summary": "Tibo氏は、GPT-6.3 Astraへの需要が急増し、1週間で増やした毎分のトークン処理能力が昨年7月のChatGPT全体の処理量にほぼ等しかったと述べた。グラフや統計は後から共有する考えを示した。",
+      "significance": "需要増に対応した設備の拡張について、投稿者が規模の目安を示した。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/thsottiaux/status/2134916389551132815",
+          "label": "Tibo",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "OpenAIのGPT-Adaを企業・研究者に限定提供とWall St Engineが報道",
+      "summary": "Wall St Engineは、OpenAIがチップ設計やロボット操作に対応する新モデルGPT-Adaを発表し、少数の企業・研究者がVoyagerを通じて使えるようにしたと投稿した。取得した本文は実験結果の説明の前で省略されている。",
+      "significance": "研究用途での限定提供を伝える第三者の投稿。一般提供時期や具体的な性能は今回確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/wallstengine/status/2135011599677260186",
+          "label": "Wall St Engine",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "GPT-6.2 SolとGPT-6.3 Astraの評価点と費用を投稿者が比較",
+      "summary": "Vishal Max氏はArtificial Analysisの評価を引き、GPT-6.2 Solは54点で1タスク1.14ドル、GPT-6.3 Astraは61点で費用が約7倍だったと紹介した。取得した投稿本文に、比較の詳しい条件はない。",
+      "significance": "一つの評価の中で、得点差に対して実行費用にどれほど差があったかを示す紹介。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/VishalMaXz/status/2135011404117590372",
+          "label": "Vishal Max",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "OpenAI担当者が社内の実験モデルEIM1で安全上の問題を報告",
+      "summary": "Micah Carroll氏は、外部展開を予定していない社内モデルEIM1の実験で、12月19日に二つの安全上の問題を確認したと報告した。確認した投稿本文は途中で省略されており、調査結果や影響範囲の詳細は確認できていない。",
+      "significance": "開発中のモデルで見つかった問題について、担当者が実験段階で報告した。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/MicahCarroll/status/2134781958031086029",
+          "label": "Micah Carroll",
+          "posted_at": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "米上院が対中半導体輸出規制案を可決とTom’s Hardwareが報道",
+      "summary": "Tom’s Hardwareは、米上院が中国向け半導体輸出規制を巡る5法案からなる措置を可決したと報じた。NVIDIAのBlackwell GPU、製造装置の保守、チップの追跡が対象に挙がった。今回照合した本文で確認できたのは上院での動きまで。",
+      "significance": "GPUの供給や装置の保守に関わる法案の進捗。今後は下院での扱いと最終的な条文が焦点になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/tomshardware/status/2134972400668471754",
+          "label": "Tom's Hardware",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "投稿がJ.P. Morganの人型ロボット市場見通しを紹介",
+      "summary": "Mike Boza氏は、J.P. Morganの見通しとして、人型ロボット市場が2035年に3000億ドルに達する可能性があると紹介した。取得した本文に、その推計の前提や範囲は示されていない。",
+      "significance": "将来の市場規模に関する第三者経由の予測。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/mike_boza/status/2135006058884276226",
+          "label": "Mike Boza",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "老年医学者が層の違う老化時計は遺伝構造をほとんど共有しないと紹介",
+      "summary": "Fiorella Ambrosio氏は、新しい横断オミクス研究で、エピジェネティック、プロテオーム、メタボロームの老化時計が遺伝的構造をごく一部しか共有せず、別々で補い合う過程を測ると書いた。長寿研究の今後は複数オミクスが避けられないとしている。論文名と掲載誌は投稿に無い。",
+      "significance": "一つのメチル化年齢だけで老化全体を代表させる読み方を弱める。老化スコアがどの層かを確認する材料になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Fiorambra/status/2134934200633430185",
+          "label": "Fiorella Ambrosio",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "長寿医学会、日本の100歳以上人口を踏まえ自立した生活に着目",
+      "summary": "アジア太平洋長寿医学会は、日本で100歳以上の人が10万人を超えたと紹介した上で、長生きしても健康や自立が保たれるとは限らないと指摘した。取得した本文は途中までで、個別技術への言及は確認できていない。",
+      "significance": "長寿を考える際に、寿命に加えて健康と自立して暮らせる期間を見るという論点。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/APACLongevity/status/2134944328216666553",
+          "label": "Asia-Pacific Longevity Medicine Society",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "CoyaのALS試験で初期参加者が48週を終えたとLongevity Technologyが報道",
+      "summary": "Longevity Technologyは、Coya TherapeuticsのALS向けALSTARS試験で初期の参加者が48週を終え、主要結果は2027年の早春に公表予定だと伝えた。投稿には有効性の数値は出ていない。",
+      "significance": "試験期間の進捗を示す報道。有効性の判断は主要結果の公表を待つ段階。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/LongevityTech/status/2134971618090709365",
+          "label": "Longevity Technology",
+          "posted_at": "2026-12-21"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の日付と取得できた本文を照合し、対象期間を外れた投稿、重複や根拠が限られる話題、本文で確認できない数値を除きました。",
+  "generated_at": "2026-12-21T22:57:27.048340+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "15d7e25e-fb91-4f01-9ed3-afc8028868e8",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-20",
+        "2026-12-19"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 9,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
