@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-22",
+  "overview": "Kimiが日常業務向けの新モデルを提供開始。Intelの中国向けAIチップに関するReuters報道、米下院の輸出規制案、Klingの生成動画の作例などをまとめました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "Claude Opus 5.6とSonnet 5.6が公開されたと第三者が投稿",
+      "summary": "Thomas Chacko氏のアカウントは、AnthropicがClaude Opus 5.6とSonnet 5.6を公開し、価格をOpus 5.5と同じにしたと投稿した。投稿には、同氏のAIエージェントが作成したと記されている。",
+      "significance": "公開と価格に関する速報。今回の収集でAnthropicの公式発表は確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/LowdCode/status/2135375993493917736",
+          "label": "Thomas Chacko",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Kimiが日常業務向けK3.2 Flashを提供開始",
+      "summary": "Kimi公式は、速度と費用効率を重視したK3.2 Flashを発表。100万トークンの文脈を扱い、画像と動画の入力に対応する。Kimi Work、Kimi Code、ウェブ版、アプリで順次提供を始めた。",
+      "significance": "長い資料や動画を扱える軽量モデルが、普段使う作業環境にも入る。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+          "label": "Kimi.ai",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Intelが中国向けAIチップで大口の確約を得たとReuters報道",
+      "summary": "Reutersは、Nvidiaが苦戦するなか、Intelが中国向けAIチップで大口の確約を得たと独占報道した。確認した投稿本文では、数量、金額、納入時期は示されていない。",
+      "significance": "中国向けAIチップの供給先を追う上での動き。実際の納入規模は今後の確認事項。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Reuters/status/2135329522836742650",
+          "label": "Reuters",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "対中AIチップ輸出規制を強める法案が米下院を通過したと投稿",
+      "summary": "Outlier Capitalは、米下院がExport Control Modernization Actを可決したと投稿した。対中AIチップ輸出に加え、チップの追跡やクラウド経由の利用も対象になると伝えた。",
+      "significance": "クラウド利用にも影響しうる法案の進捗。成立状況や施行日は今回の投稿から確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/outliercapx/status/2135375929555702052",
+          "label": "Outlier Capital",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "イスラエルがNebiusのAI計算能力を6年契約で確保とCoinvoが投稿",
+      "summary": "Coinvoは、イスラエルが海外データセンターでNvidiaのAI計算能力を利用するため、Nebiusと6年、7億8000万ドルの契約を結んだと伝えた。今回の収集で当事者の発表は確認できていない。",
+      "significance": "国外のデータセンターからAI用の計算能力を長期で確保する動きとして報じられた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Coinvo/status/2135374800595849404",
+          "label": "Coinvo",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "GelrinCの長期追跡を5年から10年に延ばす計画と第三者が投稿",
+      "summary": "gotstocks?はIBNの情報として、Regentis BiomaterialsがGelrinCの耐久性を評価する長期追跡プログラムを始めたと投稿した。追跡期間を5年から10年に延ばす計画で、追跡結果の発表時期は投稿に示されていない。",
+      "significance": "追跡計画の進捗。今回の投稿で有効性の結果は示されていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/gotstocks/status/2135375859477364800",
+          "label": "gotstocks?",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kling AIが4.5 Previewで作ったアクション動画の作例を公開",
+      "summary": "Kling AIは、Kling 4.5 Previewでクリエイターが制作したアクション場面を紹介した。全身の大きな動きや、動作の滑らかさを見せるプレビュー作例。",
+      "significance": "生成動画で、登場人物が大きく動く場面の仕上がりを確認できる。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Kling_ai/status/2135374805553541599",
+          "label": "Kling AI",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。元の投稿の日付と取得できた本文を照合し、重複や本文で裏づけられない内容を除きました。第三者の投稿で伝わった情報は、投稿者を明記しています。",
+  "generated_at": "2026-12-22T23:04:48.556166+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "380cf0df-a890-4859-9b89-3da624306bd9",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-21",
+        "2026-12-20"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 7,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
