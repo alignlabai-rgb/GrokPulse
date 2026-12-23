@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-23",
+  "overview": "Gemini 4 Neonなどの業務自動化テスト、Kimi K3.2 Flashの価格を紹介した投稿、SpaceXのNVIDIAチップ調達を巡る報道、Kling 4.5の短編作例を掲載しました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "OpenAIがGPT-6.3 Sol・Lunaと画像モデルを準備中との噂",
+      "summary": "Xの投稿者2人が、OpenAIがGPT-6.3 Sol、GPT-6.3 Luna、GPT Image 3を準備していると投稿した。一方の投稿は既存加入者向けの追加クレジットや先行利用の待機リストにも言及した。",
+      "significance": "製品名や公開時期は未確認。今回の収集でOpenAIの公式発表は確認できていない。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/TokenGremlin/status/2135701442388168760",
+          "label": "Token Gremlin",
+          "posted_at": "2026-12-23"
+        },
+        {
+          "url": "https://x.com/vicki_ranking/status/2135724604794536274",
+          "label": "Vicky",
+          "posted_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "業務自動化テストでGemini 4 Neonが100問中71問に成功と投稿",
+      "summary": "thecuxは、架空企業での事務作業を題材にしたAutomationBench 1.5の結果を紹介した。各課題で5回連続の成功を求める条件で、Gemini 4 Neonが71問、Opus 5.6が63問、GPT-6.3 Astraが45問だったと伝えた。",
+      "significance": "同じ事務作業を繰り返したときの安定性を見る比較。得点は投稿者が紹介した値。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/thecux/status/2135736153164951830",
+          "label": "thecux",
+          "posted_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Kimi K3.2 FlashのAPI価格を中国語の第三者投稿が紹介",
+      "summary": "ciyuanpureは、月之暗面のKimi K3.2 Flashの価格表として、100万トークンあたり入力2元、出力8元と紹介した。投稿は、その時点で利用できないことにも言及している。",
+      "significance": "開発者が利用費を見積もる手掛かりになる。APIの提供開始日は今回確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/3lhftf/status/2135736689859744232",
+          "label": "ciyuanpure",
+          "posted_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "SpaceXの2027年NVIDIAチップ調達が2500億ドルに達する見込みと報道",
+      "summary": "Wall St Engineは、SpaceXのNVIDIAチップ購入額が2027年に約2500億ドルに達する見通しだと投稿した。Kalshi AIも同額をニューヨーク・タイムズ報道として紹介した。",
+      "significance": "大口顧客の調達規模に関する見通し。契約額や納入の確定は今回確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/wallstengine/status/2135681735467876432",
+          "label": "Wall St Engine",
+          "posted_at": "2026-12-23"
+        },
+        {
+          "url": "https://x.com/KalshiAI/status/2135735668827627576",
+          "label": "Kalshi AI",
+          "posted_at": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "中国半導体工業協会が米下院の法案可決に反発と第三者が投稿",
+      "summary": "Carrioは、米下院でS.6088が可決された数時間後、中国半導体工業協会が国内業界向けの声明を出したと伝えた。今回照合できた投稿本文で読めたのは声明への言及まで。",
+      "significance": "米国の半導体輸出規制を巡る中国業界側の反応として伝えられた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/carrioresearch/status/2135375093987701234",
+          "label": "Carrio",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "動画制作者2人がKling 4.5を使った短編を公開",
+      "summary": "yachimatはKling 4.5で作ったバイクの追跡シーンを、teKaは同じモデルで作ったアニメ風の短編を投稿した。",
+      "significance": "同じ動画生成モデルで、異なる題材をどのように動かしたか見比べられる作例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/yachimat_manga/status/2135701921604460756",
+          "label": "yachimat",
+          "posted_at": "2026-12-23"
+        },
+        {
+          "url": "https://x.com/teKa088/status/2135447069301018961",
+          "label": "teKa",
+          "posted_at": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の日付と取得できた本文を照合し、重複と本文で確認できない内容を除きました。未発表の製品情報は噂と表示しています。",
+  "generated_at": "2026-12-23T22:58:12.137381+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "764b6f7c-167b-4dae-b8ad-bca92b645e4a",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-22",
+        "2026-12-21"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 6,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
