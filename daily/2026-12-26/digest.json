@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-26",
+  "overview": "AI研究エージェントの実行費用、Claudeでのデザイン指示例、MiniMaxを使った半導体設計の報告、米半導体各社の研究開発費を取り上げました。",
+  "items": [
+    {
+      "category": "03-ai-agents",
+      "headline": "AI研究エージェントの実行費用にモデル間で大きな差と投稿",
+      "summary": "AI Logosは、機械学習の研究やGPU処理の最適化を題材にしたDeepRSI v1.1の比較を紹介した。最大48時間の条件で、1課題あたりの費用はモデルによって3.50ドルから790ドルだったと伝えた。",
+      "significance": "長時間動く研究エージェントは、同じ課題でもモデルによって費用が大きく変わりうる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ai_logos27/status/2136823423523332165",
+          "label": "AI Logos",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Claude Opus 5.6のデザイン指示例をshiraha氏が紹介",
+      "summary": "shiraha氏は、Anthropicのガイドにある例として、Claude Opus 5.6に見た目を改善してほしいと短い言葉で明示する使い方を紹介した。",
+      "significance": "画面デザインを頼む際、機能に加えて見た目も改善対象だと伝える例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/shirahareads/status/2136823621582458887",
+          "label": "shiraha",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "MiniMax M4が中国製ツールでAIチップの設計を進めたと投稿",
+      "summary": "Md Ismail Šojal氏は、MiniMax M4が中国製の半導体設計ツールを使い、AI向け回路を論理設計から物理配置まで進めたと投稿した。取得した本文では製造や実機の結果を確認できていない。",
+      "significance": "AIモデルを半導体の設計工程に使ったという報告。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/0x0SojalSec/status/2136586974475722990",
+          "label": "Md Ismail Šojal",
+          "posted_at": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "NVIDIAの2026年度研究開発費は185億ドルとMilk Road Stocksが紹介",
+      "summary": "Milk Road Stocksは、米半導体メーカー5社の2026年度研究開発費を比較し、NVIDIAを185億ドル、Intelを138億ドル、Broadcomを110億ドルと紹介した。",
+      "significance": "投稿が比較した5社の中ではNVIDIAの支出額が最大だった。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/MilkRoadStocks/status/2136797932133421515",
+          "label": "Milk Road Stocks",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "AMDのリサ・スーCEOがAI計算需要の大幅拡大を見込むと投稿",
+      "summary": "Market Observersは、AMDのリサ・スーCEOがAIの計算需要について100倍規模の拡大を見込んでいると紹介した。取得した投稿本文には、基準とする年や予測期間が示されていない。",
+      "significance": "AI向け計算需要の将来予測として伝えられた。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/MarketObservers/status/2136809294792192131",
+          "label": "Market Observers",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の日付と取得できた本文を照合し、既出の話題や本文で確認できない詳細を除きました。費用や予測は情報を紹介した投稿者を明記しています。",
+  "generated_at": "2026-12-26T22:57:05.272300+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "2a4cf275-a582-4522-a789-394245a07e54",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 5,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
