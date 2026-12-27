@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-27",
+  "overview": "2026年12月26〜27日の検索窓では、OpenAI数学リポジトリの更新、Claude Codeの開発実態、NVIDIAのフロンティアモデル計画の伝聞、半導体と人型ロボットの市場メモ、動画生成の目視比較、老化薬候補SL-100の第三者紹介が確認できた。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "OpenAI研究者Dan Roberts氏が数学リポジトリを12月25日付で更新",
+      "summary": "OpenAIの科学者Dan Roberts氏は、同社の数学リポジトリに遅れていた更新を入れたと投稿し、履歴の2026年12月25日の節を示した。本文は更新の告知が中心で、新しい定理やベンチマークの数値は書かれていない。",
+      "significance": "主要ラボの数学研究が年末も続いていることを、当事者の投稿で確認できる。中身はGitHub側の確認が要る。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/danintheory/status/2137083755848438014",
+          "label": "Dan Roberts",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "SpeechMap運営者が年末順位の上位をAnthropic、Moonshot、OpenAIと整理",
+      "summary": "xlr8harder氏はSpeechMapの年末まとめとして、次のGrokが直近モデルと同じ得点なら首位から6位になり、2026年末の上位3組織はAnthropic、Moonshot、OpenAIの順になると書いた。同氏のリーダーボードの読みであり、各社の新モデル発表ではない。",
+      "significance": "年末の順位感と、中国のMoonshotが上位に入るという見方を、ランキング運営者の投稿から読める。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/xlr8harder/status/2137186312721731898",
+          "label": "xlr8harder",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "投稿者が1月のGoogle、Anthropic、OpenAIのモデル名をリークとして予測",
+      "summary": "iruletheworldmo氏は、内部で見ているという前提で、GoogleがOpus 5.6をNeon 2で下回り、AnthropicがModel 8で返し、OpenAIがGPT-Adaの先を見せる、との1月予測を投稿した。確認資料はなく、後でリークを出すと予告している。",
+      "significance": "未確認の製品名が流通し始めている。発表済みのモデル情報とは分けて扱う必要がある。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/iruletheworldmo/status/2136912821065748979",
+          "label": "iruletheworldmo",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "まとめ投稿が、Claude Code作者はコードを読まず検査に任せたと紹介",
+      "summary": "shirahareads氏は、Boris Cherny氏がLex Fridmanとの対談で約6カ月前からコードを読まず、Anthropicのコード量は年初の約10倍で障害は減ったと話した、と整理した。本番前検査、過去障害の学習、プライバシー、セキュリティ、信頼性の別系統を挙げている。対談本人の投稿は結果にない。",
+      "significance": "エージェント開発では、人間の通読より検査系を既定にするという現場の主張が共有されている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/shirahareads/status/2137186029383696631",
+          "label": "shiraha",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Yarchi氏が単体エージェントとAgenticのトークン差を数値付きで整理",
+      "summary": "Yarchi氏は、単体のAIエージェントと統括や共有状態を持つAgenticを区別した。Anthropicでは単体が通常チャットの約4倍、複数体は約15倍のトークンだとし、Vercelはツールを約80%削って実行が275秒から77秒、トークン37%減、精度は80%から100%になったと記す。調査評価では複数体が単体Opus 4を90.2%上回ったとも書く。",
+      "significance": "費用と精度はモデル名だけでなく、ツール数、並列、読み書きの分離で変わるという比較材料になる。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/undefinedKi/status/2136853813923385738",
+          "label": "Yarchi",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "KalshiがHuang氏によるNVIDIAのフロンティアモデル計画を投稿",
+      "summary": "Kalshiは、Jensen Huang氏がNVIDIA自らフロンティアAIモデルを構築する計画を語り、OpenAI、Anthropic、Googleと競う、と投稿した。NVIDIA公式アカウントの発表は今回の結果にない。時期やモデル名も本文にはない。",
+      "significance": "半導体最大手がモデル開発へ進むという見方が、年末の市場投稿で再び広がっている。計画段階の伝聞である。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Kalshi/status/2136923252740296708",
+          "label": "Kalshi",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "投資メモがHBM4E量産、日本の半導体支援、中国の人型ロボットを列挙",
+      "summary": "TifaLockhart725氏は、SK hynixがHBM4Eの量産を始めたとされること、日本がRapidusを含む半導体支援約1.9兆円を準備していること、中国の対米レアアース磁石輸出が11月に20%増で対日は30%減、中国が今年の人型ロボット出荷の90%超、とまとめた。企業の一次発表は結果にない。",
+      "significance": "メモリ、日本の製造投資、中国のロボット出荷が同じ年末メモに並び、供給側の注目点がまとまって見える。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/TifaLockhart725/status/2137184279058583873",
+          "label": "TifaLockhart725",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "年末の市場整理が対中AIチップ輸出規制と半導体変動を主題にした",
+      "summary": "JSOC Raider氏は、データセンター投資が前半を押し上げた後、支出の持続性や対中の先端AIチップ輸出規制で半導体が下落した、とする年末整理を投稿した。引用元は12月24日終値までの個人まとめであり、規制の条文や施行日は本文にない。",
+      "significance": "先端チップの輸出規制が、年末の半導体変動を説明する材料として市場投稿に出ている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/JSOCRaider/status/2137179884233343044",
+          "label": "JSOC Raider",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "投資投稿がAschenbrenner氏の2027年ロボット転換点という見方を紹介",
+      "summary": "阿哲聊投資は、Leopold Aschenbrenner氏が2027年をロボット分野の転換点になり得ると見ている、と紹介し、学習用計算を担うNVIDIAなど関連株を列挙した。新しい機体や試作の発表ではなく、株式向けの見方の紹介である。",
+      "significance": "人型ロボットの普及時期について、年末の投資家投稿が2027年を注目年に置いている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/damorpankaj3/status/2137186418644730363",
+          "label": "阿哲聊投資",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "第三者投稿がSinclair氏のSL-100は2027年にもヒト試験と紹介",
+      "summary": "OFO Timesは、David Sinclair氏が全身の老化反転を狙う錠剤のヒト試験を2027年にも始め得る、と紹介した。実験薬SL-100は3成分で、マウス寿命を約35%延ばしたと伝わる。別アカウントの引用であり、Sinclair氏本人の試験開始告知は今回の結果にない。",
+      "significance": "老化薬のヒト試験は早い場合で2027年という伝聞であり、承認や一般提供の段階ではない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ofotimes/status/2136945650637967683",
+          "label": "OFO Times",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Zhavoronkov氏が長寿バイオは5年前より前進したと年末に振り返り",
+      "summary": "Alex Zhavoronkov氏は、RegenerationAIの投稿を受け、長寿バイオの進度は期待より遅いが5年前より良く、大手製薬がARDDに参加していると書いた。2027年は参入の年だとし、この雇用はAIに最後まで残りやすいとも述べている。個別の試験成績はない。",
+      "significance": "創薬AIの当事者が、長寿バイオを加速の途中として自己評価している年末の一次コメントである。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/biogerontology/status/2137107187851829326",
+          "label": "Alex Zhavoronkov",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "DecagonのCyrus氏がAI設計分子を薬にする残りの壁を問うた",
+      "summary": "Decagonの研究リードCyrus氏は、AI設計の分子を治療薬にする残りのボトルネックを問い、ウェット実験の循環と細胞シミュレーションが標的選定と行き止まりの削減に効く局面が近い、との見方を示した。新しい承認や臨床数値は書いていない。",
+      "significance": "創薬AIの論点は、モデルの得点から実験ループと標的選択へ移っているという研究者の問題提起である。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/cyrusasg/status/2136898139197985198",
+          "label": "Cyrus",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "中国語投稿がAI創薬銘柄と2027年開始の新薬価格制度を整理",
+      "summary": "乌江望月氏は12月27日、次のAIの場は製薬だとし、Recursion、Schrödinger、CRISPR Therapeuticsなどを追跡候補に挙げた。引用した12月22日のメモでは、新薬の初値の仕組みが2027年1月1日からで、条件を満たす革新薬に3〜6年の価格安定期がある、と整理している。",
+      "significance": "中国の薬価安定と、設計から合成、臨床までのAI創薬の連鎖が同じ年末整理で語られている。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/WJWYZTB/status/2137107822374764737",
+          "label": "乌江望月",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "広告制作者がSeedance 2.6とKling 4.5、Muse 2を同一条件で比較",
+      "summary": "filip氏は同一キャラクター、同一プロンプト、同一台本で3モデルを比べ、Kling 4.5は安いが動きが硬く、Muse 2はさらに安く近い、実広告では顔と口の自然さからSeedance 2.6を選ぶ、と書いた。数値ベンチマークはなく、制作者の目視評価であり公式リリースの告知ではない。",
+      "significance": "動画生成の選定が、価格と口の動きという実務比較で進んでいる年末の作例である。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/filipugc/status/2136810995788173370",
+          "label": "filip",
+          "posted_at": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "投稿者が人型ロボットに見える映像は実機ではなくAI動画だと指摘",
+      "summary": "Basic Marcie氏は、胸部がNVIDIAのGPU基板に見え、体重移動もある人型ロボット映像について、回路もモーターも実在せずAI動画生成だと書いた。パロディタグ付きで、どのモデルで作ったかは書いていない。",
+      "significance": "ロボットの成果を映像だけで判断すると、生成動画と実機を取り違える余地がある。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/BasicMaricr2pl/status/2137160932271022515",
+          "label": "Basic Marcie",
+          "posted_at": "2026-12-27"
+        }
+      ]
+    }
+  ],
+  "collection_note": "検索は指定3件のみ。since 2026-12-26、until 2026-12-28、各Top10で、24時間を優先し48時間への再検索はしていない。02のDeepSeek、Qwen、Kimi、GLMの製品発表は無く、Moonshotは順位メモ内の言及のみ。Sora、Veo、Runwayの公式リリース、核融合の実験、CRISPRの新規試験も無かった。宣伝、本文のない見出し、同一話題の重複は載せていない。",
+  "generated_at": "2026-12-27T23:01:09.641109+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "7b91110f-481c-443d-b1ce-cbf1e2b0077b",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-26",
+        "2026-12-25"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 15,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
