@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-28",
+  "overview": "既出の原投稿と重なる1件を除き、11件を掲載。燕如嫣がGeminiの護欄とOpenAIの証明主張を1本の日次まとめに記載／Gynx APIがカタログ73モデル化とClaude 5.5系の約40%値下げを告知／MukenがQwen4やDeepSeekなどの拒否を下げたモデル提供を開始と発表",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "燕如嫣がGeminiの護欄とOpenAIの証明主張を1本の日次まとめに記載",
+      "summary": "@hht_vsは28日の締めくくりとして、Geminiに暗号化の護欄が付いたこと、OpenAIがBSDの強い版の証明を主張し審査待ちであること、社内エージェントが冗長文書3万行を削ったことを列挙した。併記の88点・85点は同アカウントの採点で、Claude Sonnet 5.6、Proton Translate、ElevenLabs v4を指す。",
+      "significance": "主要ラボの投稿ではなく、複数話題を1アカウントが束ねた伝聞。モデル名や点数は発表元未確認。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/hht_vs/status/2137549081585271152",
+          "label": "@hht_vs",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Gynx APIがカタログ73モデル化とClaude 5.5系の約40%値下げを告知",
+      "summary": "インドネシア向けゲートウェイGynxは、テキスト48・画像25の計73モデルになったと投稿した。新規追加としてGemini 4、Kimi K3.1、GLM-5.4、Qwen4、MiniMax M4などを挙げ、Claude Sonnet 5.5とOpus 5.5は約40%下げたと書く。各社の正式リリースではなく同社カタログの話。",
+      "significance": "開発者は再販側の品揃えと価格の変化として読める。原開発元の提供条件まではこの投稿だけでは確認できない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/gynxapi/status/2137549128900981165",
+          "label": "@gynxapi",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "MukenがQwen4やDeepSeekなどの拒否を下げたモデル提供を開始と発表",
+      "summary": "@OyetokeTはMukenで、Qwen4、DeepSeek V4.1 Flash、GLM 5.3、GLM 5.3 Flash、Muse Glimmerの拒否を下げたと紹介した。セキュリティ、生物、AI研究など他モデルが断る作業向けで、1つのAPIで利用者が規則を決めるという。",
+      "significance": "中国系ベースモデルを第三者が緩和して出す動き。用途制限の弱いAPIとして扱う必要があり、原モデルの公式版とは別。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/OyetokeT/status/2137549146383167660",
+          "label": "@OyetokeT",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "ARDUR運営がAnthropicの人間レビューは約1万行動に1記録とのMETR試算を紹介",
+      "summary": "@ardur_secは、METRの見積もりとして、Anthropicでは最初のAI監視がフラグした行動のうち、2人のレビュアーが一定の深さで読むのは最大でも約1万件に1記録だと投稿した。エージェントを大量に置くか、少人数か、人が全部読むかの選択を問うている。",
+      "significance": "エージェント増に対し人間の精読が追いつかない、という監視密度の議論。METR本人の投稿ではなく紹介。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/ardur_sec/status/2137549141144477793",
+          "label": "@ardur_sec",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Yagiが広く使われたAIエージェント財布の障害を想定したDI報告書を共有",
+      "summary": "@yagi1312はDI Intelligence Reportとして、普及したAIエージェント用ウォレットが被害を受けた場合の報告書を投稿した。本文は見出しが途中までで、詳細はengine.di.xyz上のレポートリンク先。",
+      "significance": "エージェントが資産操作まで担う前提のリスク整理。一次被害の確認ではなくシナリオ報告の共有。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/yagi1312/status/2137549147163259379",
+          "label": "@yagi1312",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "Dekoninck氏が模擬ロボット腕のチェス競技を公開、GPT-6.3 Astraが20勝",
+      "summary": "ETH ZürichのJasper Dekoninck氏はEmbodied Chess Arenaを紹介した。シミュレーション内のロボット腕でチェスを指させ、エージェントを比べる。90+0のクラシカルでGPT-6.3 Astraが首位、26局中20勝とした。実機展開ではなくシミュ上の実験的ベンチマーク。",
+      "significance": "言語性能ではなく、手順通りに腕を動かす身体化タスクでの順位。モデル名と勝数は投稿者の発表。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/j_dekoninck/status/2137549148240896018",
+          "label": "@j_dekoninck",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "市場アカウントが、トランプ氏はAI半導体輸出法案に署名も拒否もしないと投稿",
+      "summary": "@WS_Redemptionは、署名すると言った数日後にトランプ氏が法案を「ひどく危険」と呼び署名しない一方、拒否権も使わないため成立すると書いた。議会は全会一致で可決し、12月1日終値以降NVIDIAは9.5%安、AMDは3.8%高とした。",
+      "significance": "輸出規制と株価の市場解説であり、ホワイトハウスの一次投稿ではない。成立時期や条文は未確認。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/WS_Redemption/status/2137549128670269617",
+          "label": "@WS_Redemption",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Nimo PCがRyzen AI Max搭載ミニPCの64GBユニファイドメモリ構成を宣伝",
+      "summary": "Nimo PCはNIMO Mini 388をゲームと兼用向け、Mini 470を作業向けとして比較し、64GBユニファイドメモリとRadeon 8060Sを挙げた。年末年始セールの購入導線付きの製品投稿。",
+      "significance": "ローカルAI向け小型PCのメモリ構成の販促。新しいGPU世代の研究発表ではない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Nimo_PC/status/2137549147477594365",
+          "label": "@Nimo_PC",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "IntegralAnswersが細胞の初期化試験と老化薬探索へのAI利用を連載開始",
+      "summary": "@IntegralAnswersは、細胞リプログラミングのヒト臨床試験からの予備的観察があるとして、今後数日で老化の可逆性や錠剤、寿命を検討すると予告した。別投稿では、AIが標的、分子設計、毒性、細胞応答の優先順位付けに使われ、若々しい挙動を戻す化合物探索に役立つと書く。試験名は未記載。",
+      "significance": "特定の治験結果の公開ではなく解説シリーズの開始。試験の成否はこの2投稿だけでは判断できない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/IntegralAnswers/status/2137518047443526085",
+          "label": "@IntegralAnswers",
+          "posted_at": "2026-12-28"
+        },
+        {
+          "url": "https://x.com/IntegralAnswers/status/2137528386419392579",
+          "label": "@IntegralAnswers",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "MediafincaがBioAgeのBGE-102は12週でhsCRP中央値71–78%低下と紹介",
+      "summary": "@mediafincaは、肥満かつ炎症が高い成人でBGE-102が12週間のhsCRP中央値を71–78%下げ、プラセボは10%だったとBioAgeの開示を引用した。次は臨床利益の確認で、Vision試験の結果は2027年見込みとし、SEC資料へリンクしている。",
+      "significance": "炎症マーカーの低下であり、寿命や疾患予後の改善そのものは未報告、と投稿も次試験待ちと書く。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/mediafinca/status/2137534304255164867",
+          "label": "@mediafinca",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "個人開発者がSora等を使わず低解像度素材の後処理で実写感を出すと投稿",
+      "summary": "@isthathim1205は、Sora、Veo、Kling、Runway、Seedanceがなくても、544p・24fpsのオープン素材を光学的な後処理で2K・60fpsの実写寄りにできると書いた。細かさの約80%は生成時ではなく後工程だという本人の主張で、手順本体は返信募集。",
+      "significance": "閉域の動画モデルを使わない制作手順の予告。80%は測定結果ではなく投稿者の見立て。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/isthathim1205/status/2137537633643639086",
+          "label": "@isthathim1205",
+          "posted_at": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "collection_note": "指定3クエリのみをx_keyword_search（Top、各10件、since:2026-12-27 until:2026-12-29）で実行。OpenAI・Anthropic・Google・NVIDIA等の一次発表、核融合、CRISPRの実験結果、Sora・Kling・Veo・Runwayの公式リリースは含まれず。半導体は輸出法案の市場投稿と小型PC販促、ロボットはシミュのチェスが中心。長寿は12月27日分を含む。宣伝・交流のみの投稿は採用していない。",
+  "generated_at": "2026-12-28T23:01:22.781559+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "476cc25d-939f-4653-91a2-1568b66cd69b",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-27",
+        "2026-12-26"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [
+        {
+          "category": "06-longevity",
+          "headline": "Zhavoronkov氏が長寿バイオの一年を振り返り、大手製薬のARDD参加に言及",
+          "summary": "InsilicoのAleksandrs Zavoronkov氏は、DomiWilczok氏のRegenerationAI投稿を受け、長寿バイオは期待より遅いが進んだ一年だと書いた。大手製薬がARDDに出てきたとし、2027年はさらに良いと述べている。個人の所感で、新試験データはない。",
+          "significance": "業界会議と製薬の関与が広がった、という当事者の年次感。進捗の定量評価は含まれない。",
+          "status": "reported",
+          "sources": [
+            {
+              "url": "https://x.com/biogerontology/status/2137107187851829326",
+              "label": "@biogerontology",
+              "posted_at": "2026-12-27T08:43:53Z"
+            }
+          ]
+        }
+      ],
+      "retained_items": 11,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
