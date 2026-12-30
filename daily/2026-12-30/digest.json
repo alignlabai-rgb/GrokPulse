@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-30",
+  "overview": "既出の原投稿と重なる1件を除き、4件を掲載。Gemini 4 Carbonとされるモデルデータの規模を第三者が投稿／Googleが2027年にNVIDIAと同程度のAIチップ生産を見込むと投稿／AMDがGPU処理を最適化するAI「AsmEvo」を開発したと投稿",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "Gemini 4 Carbonとされるモデルデータの規模を第三者が投稿",
+      "summary": "Crazy MLは、Gemini 4 Carbonのものではないかとして、モデルの重みとされるデータの見かけの容量を約4.23 TiBと投稿した。データの出所やモデル名は確認できていない。",
+      "significance": "未確認の仕様情報。今回照合できたのは投稿本文まで。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/crazyMLguy/status/2138190531062882416",
+          "label": "Crazy ML",
+          "posted_at": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "Googleが2027年にNVIDIAと同程度のAIチップ生産を見込むと投稿",
+      "summary": "Michael Thompson氏はReutersの報道として、Googleの2027年のAIチップ生産数がNVIDIAと同程度になる見込みと紹介した。Coinvoも同様の見通しを投稿した。",
+      "significance": "チップの生産数量についての見通し。個々の性能や計算能力の比較は投稿に示されていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Coinvo/status/2138228616882180346",
+          "label": "Coinvo",
+          "posted_at": "2026-12-30"
+        },
+        {
+          "url": "https://x.com/Coccsobbins/status/2138259144499228885",
+          "label": "Michael Thompson",
+          "posted_at": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "AMDがGPU処理を最適化するAI「AsmEvo」を開発したと投稿",
+      "summary": "CrazyShyytは、AMDのAsmEvoがコンパイル済みのGPU処理を調べ、実行速度を上げるように書き換えると紹介した。投稿には高速化の数字もあるが、取得した本文で測定条件は確認できていない。",
+      "significance": "GPUのソフトウェア最適化にAIを使う例として紹介された。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/CrazyShyyt/status/2138178803688263805",
+          "label": "CrazyShyyt",
+          "posted_at": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "CapCutの動画生成クレジット3万分を受け取ったと利用者が投稿",
+      "summary": "Albrightは、CapCut内でSeedance 2.6やKling 4.5などを使える動画生成クレジットを無料で3万分受け取ったと投稿した。",
+      "significance": "一利用者が報告した利用枠。対象地域や対象者、提供期限は今回確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Albright_MXM/status/2138222963723817123",
+          "label": "Albright",
+          "posted_at": "2026-12-30"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の日付と取得できた本文を照合し、根拠を確認できない詳細を除きました。見通しや未確認の仕様は出典と確認範囲を示しています。",
+  "generated_at": "2026-12-30T23:04:26.770309+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "849a6ba5-14ee-4700-afbb-d908da132eb5",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-29",
+        "2026-12-28"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [
+        {
+          "category": "06-longevity",
+          "headline": "長寿研究の論文をAIで点検したとAbram氏が投稿",
+          "summary": "Abram氏は、長寿研究の論文にAIを使い、統計解析の誤りや欠けているデータ、画像の重複を探したと報告し、点検の資料へのリンクを掲載した。",
+          "significance": "論文の再点検に使う取り組み。個々の指摘の妥当性は今回確認できていない。",
+          "status": "official",
+          "sources": [
+            {
+              "url": "https://x.com/AbramGiller/status/2137896611535794396",
+              "label": "Abram",
+              "posted_at": "2026-12-29"
+            }
+          ]
+        }
+      ],
+      "retained_items": 4,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
