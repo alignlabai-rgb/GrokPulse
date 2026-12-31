@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-31",
+  "overview": "広告をAIに任せる際の承認と支出管理、NVIDIAの基板工場への投資を巡る報道、M5 MaxでのQwenの推論速度、Klingでの短編制作を取り上げました。",
+  "items": [
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "Zhipu AIがGLM 5.4の重みを公開したと第三者が投稿",
+      "summary": "sonuv_devは、Zhipu AIがGLM 5.4のモデルの重みを公開し、約7540億パラメータと100万トークンの文脈に対応すると伝えた。",
+      "significance": "公開の有無と仕様は今回確認できていない。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/sonuv_dev/status/2138636585159790610",
+          "label": "@sonuv_dev",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "01-ai",
+      "headline": "Houdini、プライベート推論の累計処理量が36.5億トークンを超えたと発表",
+      "summary": "Houdiniは、同社のプライベート推論サービスで累計36.5億トークン超を処理したと発表した。直近24時間に処理した9.4億トークンのうち、6.28億はDeepSeekだったとしている。",
+      "significance": "Houdiniが発表した利用量。直近24時間の処理ではDeepSeekが大半を占めた。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/Houdini_Ai/status/2138636457858433250",
+          "label": "@Houdini_Ai",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "X広告をAIエージェントに任せる前に人の承認と支出上限を設ける案",
+      "summary": "theadsengineerは、X広告コネクタでAIエージェントが広告を作成・運用できるようになったと紹介した。新しい広告は人が承認するまで下書きにし、日ごとに支出上限を設けることを提案した。",
+      "significance": "広告アカウントに書き込み権限を与える際に、公開判断と支出を管理する例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/theadsengineer/status/2138636878257463681",
+          "label": "@theadsengineer",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "製薬分野の競合調査をAIで10分に短縮した事例をEvaluateが紹介",
+      "summary": "Evaluateは、製薬分野の開発案件を調べる事業開発担当者が、NorstellaのAtlas CIを使い、従来の調査に近い結果を10分で得た事例を紹介した。",
+      "significance": "提供側が紹介した一事例。取得した投稿本文には、結果の一致度を測った方法は示されていない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/evaluatepharma/status/2138636824884981869",
+          "label": "@evaluatepharma",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "NVIDIAが韓国の半導体基板工場に67.5億ドルを投じる計画と報道",
+      "summary": "Wall St Engineは韓国経済新聞の報道として、NVIDIAがサムスン電機の韓国内の工場に67.5億ドルを投資する計画を紹介した。1月の合意を見込むと伝えている。",
+      "significance": "AIチップを載せる基板の供給確保に関する報道。合意の成立は今回確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/wallstengine/status/2138577054346141958",
+          "label": "@wallstengine",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "04-ai-hardware",
+      "headline": "M5 Maxで4ビット版Qwen3.8-27Bを毎秒149トークン処理と投稿",
+      "summary": "dimi__shは、128 GBのM5 Maxを搭載した機器で、4ビット版Qwen3.8-27Bの推論エンジンを比較した。先読み機能を有効にした条件で、Uzuは毎秒149.2トークン、Splashは129.4トークンだったと報告した。",
+      "significance": "同じ機器でも推論エンジンによって速度が変わる例。数値は投稿者の測定条件に基づく。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/dimi__sh/status/2138636296193007949",
+          "label": "@dimi__sh",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "製薬企業の7割が2年以内に治験でのAI活用拡大を計画とBiotech Times",
+      "summary": "Biotech Timesは、製薬企業の70%が2年以内に臨床試験でのAI利用を広げる計画だと伝えた。これまでの成果は中程度とする企業が多いとも報じた。",
+      "significance": "企業の導入計画に関する報道。取得した投稿本文には調査対象数が示されていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/biotechtimes_/status/2138636483296637385",
+          "label": "@biotechtimes_",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kling 4.5 Previewで45秒のアニメ短編を作った工程を紹介",
+      "summary": "Xの投稿が、制作者の45秒の短編を紹介した。髪型や衣装をキャラクターの参照画像で決め、Midjourneyで作った素材をKling 4.5 Previewで動画化したという。",
+      "significance": "場面をまたいでキャラクターの見た目をそろえるため、動画化の前に参照画像を用意した事例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/5g_on76177/status/2138636730630852874",
+          "label": "@5g_on76177",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の日付と取得できた本文を照合し、重複や確認できない詳細を除きました。第三者の測定や未確認の製品情報は出典と確認範囲を示しています。",
+  "generated_at": "2026-12-31T23:02:18.036248+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "d7ac7707-a9cd-4bd4-a210-a022bf5e5f4b",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-30",
+        "2026-12-29"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 8,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
