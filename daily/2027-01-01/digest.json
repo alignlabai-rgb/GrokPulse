@@ -1,0 +1,81 @@
+{
+  "date": "2027-01-01",
+  "overview": "OpenAIの数学リポジトリ更新、製薬分野のAI導入の動き、Kling 4.5を使ったバーチャルアイドルの映像制作を取り上げました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "Dan Roberts氏がOpenAIの数学リポジトリ更新を告知",
+      "summary": "Dan Roberts氏は12月31日、数学のリポジトリを更新したとXに投稿し、更新先へのリンクを掲載した。",
+      "significance": "更新を知らせる投稿。原投稿の本文では、追加内容や検証結果は説明されていない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/danintheory/status/2138766014485864878",
+          "label": "Dan Roberts",
+          "posted_at": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "The Inventor Islandが治験の見通しを評価するAIチームを紹介",
+      "summary": "Woody Lin氏は、治験の結果が出る前にどのような予測を立てたか記録する課題を挙げ、科学的な根拠や前提を点検するAIチーム「Virtual Biotech」を紹介した。",
+      "significance": "治験の見通しを事前に記録する取り組み。取得した本文には予測精度の結果は示されていない。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/DUNQU1/status/2138983594135842826",
+          "label": "Woody Lin",
+          "posted_at": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "製薬業界でAIの試験導入段階にいる割合が減少とBiotech Timesが報道",
+      "summary": "Biotech Timesは、AIを試験導入中の割合が半年前の25%から20%に下がり、研究開発の生産性向上が主な用途だと伝えた。",
+      "significance": "AI導入の段階についての報道。取得した投稿本文には調査対象や集計方法が示されていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/biotechtimes_/status/2138998854401810664",
+          "label": "The Biotech Times",
+          "posted_at": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "category": "08-generative-ai",
+      "headline": "Kling 4.5を使った5人組のバーチャルアイドル映像を制作者が公開",
+      "summary": "むく氏は、Midjourneyで5人分の外見と設定画を作り、Kling 4.5で映像化してティザーに編集したと投稿した。",
+      "significance": "複数のキャラクターを登場させる映像で、一人ずつ設定画を作ってから動きを付けた作例。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/muku_sns/status/2138938477278584958",
+          "label": "むく",
+          "posted_at": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。保存済みの原投稿資料で日付と本文を再確認し、対象期間外の投稿、既出の話題、本文で裏づけられない詳細を除きました。",
+  "generated_at": "2027-01-01T23:03:37.695216+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "048eecc0-9d73-42f5-8635-5a18cb724064",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2026-12-31",
+        "2026-12-30"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 4,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "cli_json_text"
+  }
+}
