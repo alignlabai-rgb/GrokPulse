@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-02",
+  "overview": "OllamaのDeepSeek-R1の版ごとの違い、AntigravityのGemini利用枠、ロボット企業Robbyantの資金調達、長寿研究の助成枠を取り上げました。",
+  "items": [
+    {
+      "category": "01-ai",
+      "headline": "NVIDIAが1月上旬にも自社AIモデルを発表するとの情報がXに",
+      "summary": "Bull TheoryとKalshiは1月1日、NVIDIAが翌週に自社のAIモデルを発表するとの情報を投稿した。モデル名や発表日は示されていない。",
+      "significance": "NVIDIAの製品発表に関する未確認情報。今回の収集では同社からの告知を確認できていない。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/BullTheoryio/status/2139063109625237719",
+          "label": "Bull Theory",
+          "posted_at": "2027-01-01"
+        },
+        {
+          "url": "https://x.com/Kalshi/status/2139096069862506517",
+          "label": "Kalshi",
+          "posted_at": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "OllamaのDeepSeek-R1はサイズによって土台が異なると投稿",
+      "summary": "No Hype AIはOllamaのDeepSeek-R1を7サイズ比較したとして、8B版はQwen、70B版はLlamaを土台とし、671B版はDeepSeek本体だと紹介した。",
+      "significance": "ローカルで使うモデルを選ぶ際に、配布名と版ごとの土台を見分ける手掛かり。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/NoHypeAI1so/status/2139361445745750197",
+          "label": "No Hype AI",
+          "posted_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "category": "02-chinese-ai-tech",
+      "headline": "DeepSeekの関連リポジトリに「DeepSeek-v5」の記載があったと投稿",
+      "summary": "DrstaOneは、GitHubのDeepSeek関連リポジトリに「DeepSeek-v5」と読める記載があったと投稿した。",
+      "significance": "識別子の記載についての未確認情報。モデルの公開や仕様を示す公式発表は確認できていない。",
+      "status": "rumor",
+      "sources": [
+        {
+          "url": "https://x.com/DrstaOne/status/2139319413920972906",
+          "label": "DrstaOne",
+          "posted_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "category": "03-ai-agents",
+      "headline": "Varun Mohan氏がAntigravityのGemini利用枠を年始にリセットしたと発表",
+      "summary": "Varun Mohan氏は1月1日、AntigravityでのGemini利用枠をリセットしたとXで発表した。投稿にはリセット後の枠の数値は示されていない。",
+      "significance": "AntigravityのGemini利用者向けの案内。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/_mohansolo/status/2139131737057951781",
+          "label": "Varun Mohan",
+          "posted_at": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "Teslaのサッカー実演は遠隔操作なしだったと第三者が紹介",
+      "summary": "2xnmoreは、Teslaがロボットのサッカー実演について、遠隔操作する担当者はいなかったと説明したと投稿した。",
+      "significance": "実演での操作方法に関する伝聞。機体の型式や自律運転の詳しい条件は今回確認できていない。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/2xnmore/status/2139361077385212087",
+          "label": "2xnmore",
+          "posted_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "category": "05-physical-tech",
+      "headline": "Robbyantが約8.4億ドルを調達したと第三者が投稿",
+      "summary": "JesiRaは、Ant Group傘下のロボット企業Robbyantが約8.4億ドルを調達し、ロボットの認識や動作を担うAIモデルに充てると伝えた。",
+      "significance": "ロボットの制御技術への投資に関する投稿。今回掲載した金額は第三者が伝えた概算。",
+      "status": "reported",
+      "sources": [
+        {
+          "url": "https://x.com/Jesiraweb3/status/2139361901347819743",
+          "label": "JesiRa",
+          "posted_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "category": "06-longevity",
+      "headline": "Norn Groupが長寿研究助成の次回枠を1500万ドルと案内",
+      "summary": "Norn Groupは、Impetus Grantsがこれまでに3400万ドルを助成したと紹介し、次回の助成総額として1500万ドルを挙げた。",
+      "significance": "長寿研究の助成規模を示す主催側の案内。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/NornGroup/status/2139155331523502329",
+          "label": "Norn Group",
+          "posted_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "category": "07-biotech",
+      "headline": "AttentionVCがCES期間中にロボット・バイオ分野の交流会を案内",
+      "summary": "AttentionVCは、1月6日にラスベガスで、ロボットなどの物理AIとバイオ分野の関係者を対象に「Frontier House」を開くと告知した。Justin Zhou氏も開催を案内した。",
+      "significance": "CESに合わせた招待制の業界交流会。",
+      "status": "official",
+      "sources": [
+        {
+          "url": "https://x.com/attentionvchq/status/2139148910426022133",
+          "label": "AttentionVC",
+          "posted_at": "2027-01-01"
+        },
+        {
+          "url": "https://x.com/rowanzhou/status/2139150342235549793",
+          "label": "Justin Zhou",
+          "posted_at": "2027-01-02"
+        }
+      ]
+    }
+  ],
+  "collection_note": "X検索は3回。原投稿の日付と取得できた本文を照合し、対象期間外の投稿や本文に根拠がない詳細を除きました。未確認の製品情報には噂と表示しています。",
+  "generated_at": "2027-01-02T23:03:28.372698+09:00",
+  "collector": {
+    "model": "grok-4.7-build-fast",
+    "session_id": "4b6efef4-f41d-473a-b264-d0119b44967e",
+    "deduplication": {
+      "previous_verified_dates": [
+        "2027-01-01",
+        "2026-12-31"
+      ],
+      "rule": "All source post IDs already present in the last two calendar dates of Pages-verified editions",
+      "removed_items": [],
+      "retained_items": 8,
+      "offline_only": true
+    },
+    "receipt": "receipt.json",
+    "source_provenance_verified": true,
+    "output_decoder": "reviewed_exact_narration_prefix"
+  }
+}
